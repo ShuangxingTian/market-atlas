@@ -1,0 +1,728 @@
+{
+  "scope": "A股半导体材料、EDA与IP公司及其与AI芯片、HBM、先进逻辑和先进封装的产业关联",
+  "asOf": "2026-11-16",
+  "aShareCompanies": [
+    {
+      "name": "沪硅产业",
+      "code": "688126.SH",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [],
+      "productTags": [
+        "300mm硅片",
+        "200mm及以下硅片",
+        "SOI硅片",
+        "外延片"
+      ],
+      "subfield": "半导体硅片",
+      "companyProfile": "公司主营半导体硅片研发、生产与销售，核心产品包括300mm抛光片、外延片及200mm及以下硅片，并布局SOI硅片。产品主要用于逻辑、存储、模拟、功率器件及传感器等芯片制造，客户为境内外晶圆制造企业。",
+      "coreProducts": "产品覆盖300mm半导体抛光片、外延片，200mm及以下抛光片、外延片和SOI硅片，可服务先进逻辑、存储、模拟、功率及射频等器件制造，不同尺寸与工艺对应差异化产线。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年主营业务中，境内收入26.7275亿元，其他国家和地区收入10.0644亿元，占主营收入约72.65%和27.35%；区域口径为主营业务收入。",
+      "chainPosition": "直接上游为多晶硅、石英坩埚、石墨件及抛光材料等供应；直接下游为晶圆制造企业；终端用于逻辑、存储、功率、模拟及传感器芯片。",
+      "customerTypes": "境内外逻辑、存储、模拟及功率器件晶圆制造企业，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "立昂微",
+          "TCL中环",
+          "有研硅"
+        ],
+        "overseas": [
+          "信越化学",
+          "SUMCO",
+          "环球晶圆"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入37.1603亿元，归母净利润亏损15.0751亿元；300mm半导体硅片收入24.39亿元，200mm及以下硅片收入11.25亿元，两类产品构成主要收入来源。",
+      "upstreamDependencies": "直接上游为多晶硅、石英坩埚、石墨件及抛光材料等供应。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "公司300mm硅片是先进逻辑与存储芯片制造的基础材料。年报称人工智能相关应用驱动全球半导体硅片、特别是300mm硅片需求回暖；2026年上半年300mm销量同比增超90%，但未披露AI芯片对应收入或订单，不能将销量增长全部归因于AI。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪300mm硅片销量增长能否持续转化为收入和现金流改善；持续关注并跟踪产能利用率、产品结构及SOI等高端硅片的客户验证和放量进度",
+      "risks": "硅片价格低位与新增产能爬坡可能继续压制盈利和资产使用效率；2025年计提约4亿元商誉减值，后续仍需关注资产减值及亏损延续风险",
+      "dataAsOf": "2026-08-20",
+      "sources": [
+        {
+          "title": "沪硅产业2025年年度报告",
+          "publisher": "沪硅产业",
+          "date": "2026-04-17",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-17/688126_20260417_68CL.pdf",
+          "quote": "2025年，受人工智能相关应用驱动，全球半导体硅片需求、特别是300mm半导体硅片需求回暖，重回上升通道。"
+        },
+        {
+          "title": "沪硅产业2026年半年度报告",
+          "publisher": "沪硅产业",
+          "date": "2026-08-20",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-20/688126_20260820_6ZIJ.pdf",
+          "quote": "300mm半导体硅片的销量同比增幅超过90%"
+        }
+      ],
+      "unverified": "但未披露AI芯片对应收入或订单，不能将销量增长全部归因于AI。"
+    },
+    {
+      "name": "立昂微",
+      "code": "605358.SH",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [],
+      "productTags": [
+        "12英寸硅片",
+        "半导体外延片",
+        "功率器件芯片",
+        "化合物射频芯片"
+      ],
+      "subfield": "半导体硅片与功率射频芯片",
+      "companyProfile": "公司主营半导体硅片、功率器件芯片及化合物半导体射频芯片，硅片覆盖6至12英寸抛光片和外延片。产品用于逻辑、存储、功率、模拟及射频器件制造，并服务汽车电子、通信和云计算等应用。",
+      "coreProducts": "核心产品包括6至12英寸半导体抛光片与外延片、功率器件芯片，以及化合物半导体射频芯片；其中12英寸轻掺外延片可用于高端处理器、AI加速器及云计算逻辑器件。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年主营业务收入中，境内32.6760亿元、境外2.8370亿元，分别约占92.01%和7.99%；该比例按主营业务分地区收入计算。",
+      "chainPosition": "直接上游包括多晶硅、石英坩埚及化学品等；直接下游为晶圆制造和功率、射频器件客户；终端覆盖计算、通信、汽车电子及工业控制。",
+      "customerTypes": "逻辑及存储晶圆厂、功率器件和射频芯片制造企业，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "沪硅产业",
+          "TCL中环",
+          "有研硅"
+        ],
+        "overseas": [
+          "信越化学",
+          "SUMCO",
+          "环球晶圆"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入35.9092亿元，归母净利润亏损1.4244亿元；半导体硅片业务收入26.7868亿元，其中12英寸硅片收入8.5937亿元，同比增长65.63%，是重要增长构成。",
+      "upstreamDependencies": "直接上游包括多晶硅、石英坩埚及化学品等。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "公司12英寸轻掺外延片明确用于高端CPU、GPU、AI加速器和云计算等高算力逻辑器件，功率器件亦可服务相关电源场景。上述披露证明产品应用关联，但未给出AI产品收入、订单或客户占比，不能将12英寸硅片整体增长视为AI收入。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪12英寸硅片收入增长、产能利用率和外延片结构升级；持续关注并跟踪功率器件与化合物射频业务的盈利修复及高算力应用产品验证进展",
+      "risks": "2025年12英寸硅片毛利率为-33.16%，规模化生产尚未带来正向毛利；行业价格压力与扩产折旧可能延续，并影响硅片业务现金流和整体利润",
+      "dataAsOf": "2026-08-08",
+      "sources": [
+        {
+          "title": "立昂微2025年年度报告",
+          "publisher": "立昂微",
+          "date": "2026-04-28",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-28/605358_20260428_6GZQ.pdf",
+          "quote": "12英寸轻掺外延片……应用于高端处理器CPU/GPU、AI加速器、WiFi控制器、汽车电子、通讯设备、云计算等高算力逻辑器件。"
+        },
+        {
+          "title": "立昂微2026年半年度报告",
+          "publisher": "立昂微",
+          "date": "2026-08-08",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-08/605358_20260808_4H79.pdf",
+          "quote": "营业收入209,426.39166,578.1825.72"
+        }
+      ],
+      "unverified": "但未给出AI产品收入、订单或客户占比，不能将12英寸硅片整体增长视为AI收入。"
+    },
+    {
+      "name": "江丰电子",
+      "code": "300666.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [
+        "chip-equipment"
+      ],
+      "productTags": [
+        "超高纯金属靶材",
+        "钨靶",
+        "铜靶",
+        "半导体精密零部件"
+      ],
+      "subfield": "超高纯靶材与半导体零部件",
+      "companyProfile": "公司主营超高纯金属溅射靶材和半导体精密零部件，靶材涵盖铝、钛、铜、钨等品类，零部件覆盖多种晶圆制造工艺。产品用于逻辑、存储等芯片制造及半导体设备配套，客户包括境内外晶圆厂和设备厂商。",
+      "coreProducts": "超高纯金属溅射靶材包括铝、钛、铜、钨及合金产品，用于晶圆制造薄膜沉积；半导体精密零部件覆盖刻蚀、薄膜沉积、离子注入等设备所需部件，并提供相关表面处理服务。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内外均有",
+      "customerRegionBasis": "2025年内销收入30.356亿元、外销收入15.685亿元，分别占营业收入65.93%和34.07%，境内外均有较大业务规模，不能按公司所在地推定最终应用区域。",
+      "chainPosition": "直接上游为高纯铝、钛、铜、钨等金属及零部件原材料；直接下游为晶圆制造厂和半导体设备企业；终端进入逻辑、存储等芯片。",
+      "customerTypes": "境内外逻辑、存储晶圆制造企业及半导体设备厂商，认证供应商身份不等于AI客户认定。",
+      "competitors": {
+        "domestic": [
+          "有研新材",
+          "阿石创"
+        ],
+        "overseas": [
+          "霍尼韦尔",
+          "东曹",
+          "JX金属"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入46.0410亿元，归母净利润4.9950亿元；超高纯金属溅射靶材收入28.499亿元，占61.90%，半导体精密零部件收入10.839亿元，占23.54%。",
+      "upstreamDependencies": "高纯铝、钛、铜、钨等金属原料及精密零部件制造材料",
+      "aiRelationType": "自研产品",
+      "relationDescription": "公司靶材用于逻辑和存储晶圆制造的薄膜沉积环节，超高纯钨靶已在多家国际存储芯片制造商批量应用。年报说明AI与HBM技术重塑存储市场并带动钨靶需求，但未披露AI或HBM专项收入、订单及客户金额，存储业务不能整体归为AI。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "台积电、SK海力士、中芯国际、联华电子等（公开披露为认证供应商，不等同AI客户）",
+      "focus": "关注超高纯钨靶等高端靶材在存储客户的批量应用与产品升级；持续跟踪并观察半导体精密零部件收入增长、产能释放及第二业务构成改善情况",
+      "risks": "2026年上半年归母利润受2.9656亿元投资收益影响，与扣非表现不可直接比较；金属原料价格波动及零部件扩产爬坡可能影响毛利率和新增资产回报",
+      "dataAsOf": "2026-09-30",
+      "sources": [
+        {
+          "title": "江丰电子2025年年度报告",
+          "publisher": "江丰电子",
+          "date": "2026-04-16",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225108970.PDF",
+          "quote": "超高纯金属溅射靶材和半导体精密零部件的研发、生产及销售"
+        },
+        {
+          "title": "江丰电子2026年半年度报告（更正后）",
+          "publisher": "江丰电子",
+          "date": "2026-09-30",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225591210.PDF",
+          "quote": "近年来存储芯片市场由人工智能（AI）和高带宽内存（HBM）技术重塑，导致超高纯钨靶的市场需求激增……近年来公司生产的超高纯钨靶已在多家国际知名存储芯片制造商实现批量应用。"
+        }
+      ],
+      "unverified": "但未披露AI或HBM专项收入、订单及客户金额，存储业务不能整体归为AI。"
+    },
+    {
+      "name": "安集科技",
+      "code": "688019.SH",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [
+        "chip-packaging"
+      ],
+      "productTags": [
+        "化学机械抛光液",
+        "功能性清洗液",
+        "电镀液及添加剂",
+        "先进封装材料"
+      ],
+      "subfield": "CMP与湿电子化学品",
+      "companyProfile": "公司主营化学机械抛光液和功能性湿电子化学品，产品包括铜及铜阻挡层、钨、介质抛光液，以及清洗液、电镀液和添加剂。材料用于晶圆制造和先进封装工艺，客户以境内集成电路制造企业为主。",
+      "coreProducts": "核心产品为化学机械抛光液、功能性清洗液、电镀液及添加剂，覆盖铜、钨、介质和硅等材料的平坦化与清洗；铜电镀液已量产，先进封装锡银及硅通孔电镀液仍在开发验证。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年中国大陆收入24.164亿元、其他地区收入0.878亿元，分别约占营业收入96.49%和3.51%；区域数据按营业收入口径计算。",
+      "chainPosition": "直接上游为纳米磨料、功能化学品和添加剂等原料；直接下游为晶圆制造及先进封装企业；终端用于逻辑、存储和三维集成芯片。",
+      "customerTypes": "逻辑、存储等晶圆制造企业及先进封装客户，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "鼎龙股份",
+          "上海新阳"
+        ],
+        "overseas": [
+          "杜邦",
+          "Entegris",
+          "Fujimi"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入25.0422亿元，归母净利润7.8365亿元；化学机械抛光液收入20.398亿元，同比增长32.06%，功能性湿电子化学品收入4.529亿元，同比增长63.73%。",
+      "upstreamDependencies": "直接上游为纳米磨料、功能化学品和添加剂等原料。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "抛光液、清洗液和电镀液可用于先进逻辑、存储及三维集成制造，先进封装材料与HBM相关工艺存在通用材料关联。大马士革铜电镀液已量产销售，但TSV和锡银电镀液仍处开发验证，公司未披露AI、HBM或先进封装专项收入与订单。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪抛光液和湿电子化学品放量、产品组合及毛利率变化；持续关注并跟踪先进封装锡银和硅通孔电镀液验证节奏，区分在研项目与量产收入",
+      "risks": "2025年前五名客户销售占比75.65%，主要客户需求或采购变化影响较大；TSV及锡银电镀液仍在开发验证，商业化进度和收入贡献存在不确定性",
+      "dataAsOf": "2026-08-27",
+      "sources": [
+        {
+          "title": "安集科技2025年年度报告",
+          "publisher": "安集科技",
+          "date": "2026-04-16",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-16/688019_20260416_PN5S.pdf",
+          "quote": "集成电路制造领域的大马士革工艺铜电镀液及添加剂已进入量产阶段，实现销售，先进封装锡银电镀液及添加剂以及硅通孔电镀液及添加剂开发及验证按计划进行。"
+        },
+        {
+          "title": "安集科技2026年半年度报告",
+          "publisher": "安集科技",
+          "date": "2026-08-27",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-27/688019_20260827_B2BE.pdf",
+          "quote": "营业收入1,526,359,564.441,141,453,109.7533.72"
+        }
+      ],
+      "unverified": "但TSV和锡银电镀液仍处开发验证，公司未披露AI、HBM或先进封装专项收入与订单。"
+    },
+    {
+      "name": "鼎龙股份",
+      "code": "300054.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [
+        "chip-packaging",
+        "chip-design"
+      ],
+      "productTags": [
+        "CMP抛光垫",
+        "抛光液及清洗液",
+        "先进封装材料",
+        "晶圆光刻胶",
+        "显示材料"
+      ],
+      "subfield": "半导体材料与显示材料",
+      "companyProfile": "公司业务包括半导体材料、显示材料、打印复印耗材及芯片设计，半导体材料覆盖抛光垫、抛光液、清洗液和先进封装材料。产品用于晶圆制造、封装和显示面板生产，并服务境内外制造客户。",
+      "coreProducts": "半导体材料包括CMP抛光垫、抛光液、清洗液、晶圆光刻胶及先进封装材料；同时经营显示材料和打印复印耗材，另有芯片设计业务，形成多业务并行的经营结构。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内外均有",
+      "customerRegionBasis": "2025年境内收入约占70.28%，境外收入约占29.72%；该口径包含半导体材料、显示材料及传统耗材等业务，不代表半导体板块单独区域构成。",
+      "chainPosition": "直接上游为树脂、磨料及功能化学品等原料；直接下游为晶圆厂、封装厂和显示面板厂；终端用于逻辑、存储、三维集成芯片及显示产品。",
+      "customerTypes": "晶圆制造企业、先进封装企业、显示面板厂及打印耗材客户，具体半导体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "安集科技",
+          "上海新阳"
+        ],
+        "overseas": [
+          "杜邦",
+          "Entegris",
+          "Fujimi"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入36.599亿元，归母净利润7.202亿元；半导体板块收入20.86亿元，同比增长37.27%、占57%，其中抛光垫收入10.91亿元，抛光液及清洗液收入2.94亿元。",
+      "upstreamDependencies": "直接上游为树脂、磨料及功能化学品等原料。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "CMP材料及先进封装材料可用于逻辑、存储和三维集成芯片制造，受晶圆制造与先进封装需求带动。2026年上半年抛光垫收入同比增长56.83%，但公司未披露AI专项收入或订单；产线AI功能改造属于内部生产提效，不是AI芯片产品收入证据。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "关注抛光垫、抛光液和清洗液持续放量及半导体板块收入占比提升；持续跟踪并观察先进封装材料与晶圆光刻胶验证进度，区分内部AI改造和外部产品收入",
+      "risks": "高端晶圆光刻胶和先进封装材料尚未形成盈利，验证及爬坡仍需投入；传统打印耗材业务波动与新材料产线爬坡并存，可能影响整体利润结构",
+      "dataAsOf": "2026-08-26",
+      "sources": [
+        {
+          "title": "鼎龙股份2025年年度报告",
+          "publisher": "鼎龙股份",
+          "date": "2026-03-27",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036149.PDF",
+          "quote": "生产运营方面，公司持续推进产线智能化升级，对部分产线进行AI功能改造，通过智能化技术赋能生产全流程……"
+        },
+        {
+          "title": "鼎龙股份2026年半年度报告",
+          "publisher": "鼎龙股份",
+          "date": "2026-08-26",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225507131.PDF",
+          "quote": "2026年上半年度，实现产品销售收入7.45亿元，同比增长56.83%。"
+        }
+      ],
+      "unverified": "但公司未披露AI专项收入或订单；产线AI功能改造属于内部生产提效，不是AI芯片产品收入证据。"
+    },
+    {
+      "name": "南大光电",
+      "code": "300346.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [],
+      "productTags": [
+        "先进前驱体",
+        "电子特气",
+        "ArF光刻胶",
+        "MO源"
+      ],
+      "subfield": "前驱体、电子特气与光刻胶",
+      "companyProfile": "公司主营先进前驱体材料、电子特气和光刻胶，核心产品包括MO源、半导体前驱体、氢类及氟类特气和ArF光刻胶。产品用于集成电路、LED、显示及光伏制造，其中光刻胶服务先进晶圆制造工艺。",
+      "coreProducts": "产品矩阵包括先进前驱体、MO源、氢类和氟类电子特气，以及ArF光刻胶和配套材料；材料用于薄膜沉积、掺杂、刻蚀和光刻等工艺，覆盖集成电路及其他电子制造场景。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年境内收入约23.8877亿元、境外收入约1.9669亿元，境内占比约92.39%；该口径为公司整体业务区域收入，并非ArF光刻胶单独构成。",
+      "chainPosition": "直接上游为金属有机物、氟化物及高纯气体等化工原料；直接下游为晶圆制造、LED和显示企业；终端包括逻辑、存储、光电子及显示器件。",
+      "customerTypes": "集成电路制造企业、LED及显示等电子制造客户，具体光刻胶客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "雅克科技",
+          "晶瑞电材",
+          "彤程新材"
+        ],
+        "overseas": [
+          "东京应化",
+          "JSR",
+          "信越化学"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入25.855亿元，归母净利润3.198亿元；电子特气收入15.355亿元，是主要收入构成之一。ArF光刻胶已有六款通过客户验证，全年光刻胶收入突破2000万元。",
+      "upstreamDependencies": "直接上游为金属有机物、氟化物及高纯气体等化工原料。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "前驱体、电子特气和ArF光刻胶是先进逻辑及存储晶圆制造的通用材料，可随先进制程和存储扩产进入相关供应链。2025年新增三款ArF光刻胶通过验证并取得订单，但光刻胶收入未按AI、逻辑或存储终端拆分，不能将2000万元光刻胶收入认定为AI收入。",
+      "commercializationStage": "小批量",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪六款ArF光刻胶验证后订单转化、小批量供货及收入增长；持续关注并跟踪前驱体和电子特气产品升级，以及光刻胶稳定生产和客户复购情况",
+      "risks": "通过验证不等于六款产品均已稳定批量供货，仍需观察批次一致性和复购；光刻胶当前收入规模较小，产线良率、客户导入节奏及替代进度存在不确定性",
+      "dataAsOf": "2026-04-15",
+      "sources": [
+        {
+          "title": "南大光电2025年年度报告",
+          "publisher": "南大光电",
+          "date": "2026-04-10",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087469.PDF",
+          "quote": "2025年，公司新增三款ArF光刻胶通过客户验证并取得订单……"
+        },
+        {
+          "title": "南大光电投资者关系活动记录表",
+          "publisher": "南大光电",
+          "date": "2026-04-15",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225106492.PDF",
+          "quote": "经过多年努力，已有六款ArF光刻胶通过客户验证，2025年光刻胶收入突破两千万。"
+        }
+      ],
+      "unverified": "但光刻胶收入未按AI、逻辑或存储终端拆分，不能将2000万元光刻胶收入认定为AI收入。"
+    },
+    {
+      "name": "华特气体",
+      "code": "688268.SH",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": [
+        "chip-packaging"
+      ],
+      "productTags": [
+        "电子特种气体",
+        "TSV刻蚀气体",
+        "氦气",
+        "普通工业气体",
+        "气体设备工程"
+      ],
+      "subfield": "电子特种气体",
+      "companyProfile": "公司以特种气体为核心，同时经营普通工业气体及气体设备与工程，产品包括刻蚀、清洗、沉积、光刻等制程用气。材料服务集成电路、显示面板、LED及光伏等领域，客户以境内电子制造企业为主。",
+      "coreProducts": "核心产品为集成电路制造用特种气体，覆盖刻蚀、清洗、薄膜沉积、光刻和掺杂等工艺，并经营氦气、普通工业气体、气体设备及工程服务，可提供多品类气体供应方案。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年主营业务中，境内收入10.6325亿元、境外收入3.0660亿元，分别约占77.62%和22.38%；比例按主营业务分地区收入计算。",
+      "chainPosition": "直接上游为气体原料、空分及化工供应和储运设备；直接下游为晶圆厂、封装厂及显示等电子制造企业；终端用于逻辑、存储和三维集成芯片。",
+      "customerTypes": "集成电路制造及封装企业、显示面板、LED和光伏等电子制造客户，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "金宏气体",
+          "中船特气"
+        ],
+        "overseas": [
+          "林德",
+          "液化空气",
+          "空气产品"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入14.1875亿元，归母净利润1.3535亿元；特种气体收入9.2362亿元，普通工业气体收入2.8939亿元，设备与工程收入1.5684亿元，半导体应用收入6.5526亿元。",
+      "upstreamDependencies": "氦气等气体原料供应、储运资源及国际供应链稳定性",
+      "aiRelationType": "自研产品",
+      "relationDescription": "公司为HBM核心TSV刻蚀提供高端特气，产品可进入HBM先进封装相关制造环节，已形成实际业务关联。但公司未披露HBM或AI专项收入、订单；氦气2025年综合收入约占总营收12%，其下游应用环节比例无法确认，不能全部归入AI或半导体。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "关注TSV刻蚀等高端特气在存储与先进封装客户中的放量；持续跟踪并观察半导体应用收入、特种气体产品结构及氦气业务贡献，避免混同下游口径",
+      "risks": "传统氟碳气体价格压力可能拖累部分产品盈利；氦气原料供应及价格受全球资源和地缘政治影响，且下游环节比例不清增加需求判断难度",
+      "dataAsOf": "2026-08-26",
+      "sources": [
+        {
+          "title": "华特气体2025年年度报告",
+          "publisher": "华特气体",
+          "date": "2026-04-10",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-10/688268_20260410_QS6U.pdf",
+          "quote": "公司为HBM核心TSV刻蚀提供高端特气，直接受益于HBM爆发。"
+        },
+        {
+          "title": "华特气体2026年半年度报告",
+          "publisher": "华特气体",
+          "date": "2026-08-26",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-26/688268_20260826_MJXR.pdf",
+          "quote": "营业收入872,389,094.00676,528,832.7828.95"
+        },
+        {
+          "title": "华特气体投资者关系活动记录表",
+          "publisher": "华特气体",
+          "date": "2026-04-16",
+          "url": "http://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20260416/734ff93a6415426da31795bdd87ae96f.PDF",
+          "quote": "2025年度，公司氦气品类综合收入占营业收入约12%……在半导体领域可使用的环节也比较多，公司无法确认下游客户在应用于各环节中的比例。"
+        }
+      ],
+      "unverified": "氦气在半导体各制造环节的使用比例未获公司确认，不采用第三方拆分。"
+    },
+    {
+      "name": "华大九天",
+      "code": "301269.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-eda",
+      "relatedSegments": [
+        "chip-design",
+        "chip-manufacturing",
+        "chip-packaging"
+      ],
+      "productTags": [
+        "模拟电路EDA",
+        "数字电路EDA",
+        "晶圆制造EDA",
+        "3DIC物理验证",
+        "存储及射频EDA"
+      ],
+      "subfield": "全品类EDA工具",
+      "companyProfile": "公司主营EDA软件授权与技术服务，并提供相关硬件及代理软件，产品覆盖模拟、数字、存储、射频、平板显示及晶圆制造EDA。工具用于芯片设计、验证、制造和先进封装，服务集成电路设计与制造企业。",
+      "coreProducts": "产品包括模拟与数字电路设计、存储和射频设计、晶圆制造及平板显示EDA工具，并提供物理验证和3DIC设计支持；收入以软件授权和技术服务为主，另有硬件及代理软件销售。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年境内收入11.9363亿元、境外收入1.3135亿元，分别占营业收入90.09%和9.91%；境内外口径为软件、服务及其他业务合并收入。",
+      "chainPosition": "直接上游为软件开发、计算平台及部分硬件和代理工具供应；直接下游为芯片设计、晶圆制造和封装企业；终端用于各类集成电路及3DIC产品。",
+      "customerTypes": "芯片设计公司、晶圆制造企业、封装企业及科研院所，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "概伦电子",
+          "广立微"
+        ],
+        "overseas": [
+          "新思科技",
+          "铿腾电子",
+          "西门子EDA"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入13.2498亿元，净利润约0.61亿元；软件销售收入10.7451亿元，占81.10%，技术服务收入2.0128亿元，占15.19%，硬件及代理软件等收入0.4918亿元。",
+      "upstreamDependencies": "直接上游为软件开发、计算平台及部分硬件和代理工具供应。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "公司EDA工具可用于AI芯片设计和验证，并推进AI与EDA结合；Argus3DIC平台支持2.5D/3D异构集成封装全链路物理验证，可服务Chiplet及高算力芯片设计。产品已形成销售，但未披露AI芯片、3DIC或AI+EDA专项收入和订单。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪数字、存储及3DIC工具的商业化授权和客户扩展；持续关注并跟踪AI与EDA融合功能落地、软件收入结构及技术服务收入持续性",
+      "risks": "2025年研发费用占营收64.84%，高研发投入与2026年上半年亏损带来盈利波动；客户采购存在季节性，项目验收和授权确认节奏可能造成期间业绩起伏",
+      "dataAsOf": "2026-08-29",
+      "sources": [
+        {
+          "title": "华大九天2025年年度报告",
+          "publisher": "华大九天",
+          "date": "2026-04-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225217315.PDF",
+          "quote": "报告期内，公司新推出首款业界领先的Argus3DIC物理验证平台，全面支持2.5D/3D异构集成封装设计，可实现3DIC多元化协同设计到封装的全链路物理验证。"
+        },
+        {
+          "title": "华大九天2026年半年度报告",
+          "publisher": "华大九天",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525615.PDF",
+          "quote": "2026年1-6月，公司实现营业收入56,646.17万元，同比增长12.95%。"
+        }
+      ],
+      "unverified": "但未披露AI芯片、3DIC或AI+EDA专项收入和订单。"
+    },
+    {
+      "name": "概伦电子",
+      "code": "688206.SH",
+      "layerId": "chips",
+      "segmentId": "chip-eda",
+      "relatedSegments": [
+        "chip-design",
+        "chip-manufacturing",
+        "chip-equipment"
+      ],
+      "productTags": [
+        "制造类EDA",
+        "设计类EDA",
+        "器件建模与仿真",
+        "半导体特性测试系统",
+        "技术开发解决方案"
+      ],
+      "subfield": "制造与设计EDA及测试系统",
+      "companyProfile": "公司经营制造类和设计类EDA软件、半导体器件特性测试系统及技术开发解决方案，不是纯软件企业。产品用于器件建模、电路设计仿真、良率提升和特性测试，服务芯片设计、制造及科研客户。",
+      "coreProducts": "核心产品包括制造类EDA、设计类EDA、半导体器件特性测试系统和技术开发解决方案；软件覆盖建模、仿真、验证及良率管理，测试系统提供器件电性测量与数据获取能力。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年境内收入3.6315亿元、境外收入1.1319亿元，分别约占主营业务收入76.24%和23.76%；比例按主营业务分地区收入计算。",
+      "chainPosition": "直接上游为软件开发、计算平台及测试仪器部件供应；直接下游为芯片设计、晶圆制造和科研客户；终端用于存储、人工智能、高性能计算及汽车芯片。",
+      "customerTypes": "芯片设计公司、晶圆制造企业、IDM及科研机构，具体客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "华大九天",
+          "广立微"
+        ],
+        "overseas": [
+          "新思科技",
+          "铿腾电子",
+          "西门子EDA"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入4.8367亿元，归母净利润0.3424亿元；制造类和设计类EDA分别收入1.2296亿元、1.9098亿元，测试系统收入0.7701亿元，技术开发解决方案收入0.8539亿元。",
+      "upstreamDependencies": "直接上游为软件开发、计算平台及测试仪器部件供应。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "设计类EDA产品覆盖存储器、人工智能、高性能计算和汽车电子等领域，可支持AI芯片设计、仿真和验证；制造类工具与测试系统亦可服务相关器件开发。软件授权和硬件测试均构成收入，但公司未披露AI或高性能计算专项收入、订单及客户占比。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "跟踪设计和制造类EDA授权收入增长及境内外客户拓展；持续关注并跟踪测试系统收入修复、技术开发项目交付，以及软件与硬件协同商业化",
+      "risks": "2025年扣非净利润亏损0.5957亿元且研发投入占营收67.48%，盈利质量仍需观察；测试系统收入同比下降34.41%，硬件交付及需求变化可能影响业务结构",
+      "dataAsOf": "2026-08-27",
+      "sources": [
+        {
+          "title": "概伦电子2025年年度报告",
+          "publisher": "概伦电子",
+          "date": "2026-04-16",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-16/688206_20260416_UGLO.pdf",
+          "quote": "公司设计类产品全面覆盖存储器、人工智能、高性能计算和汽车电子等领域……"
+        },
+        {
+          "title": "概伦电子2026年半年度报告",
+          "publisher": "概伦电子",
+          "date": "2026-08-27",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-27/688206_20260827_8RKP.pdf",
+          "quote": "2026年上半年营业收入同比增长10.05%，主要系报告期内提高产品竞争力，新增订单增加，EDA工具授权、半导体器件特性测试系统及技术开发解决方案收入均实现不同程度增长所致。"
+        }
+      ],
+      "unverified": "但公司未披露AI或高性能计算专项收入、订单及客户占比。"
+    },
+    {
+      "name": "广立微",
+      "code": "301095.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-eda",
+      "relatedSegments": [
+        "chip-manufacturing",
+        "chip-equipment"
+      ],
+      "productTags": [
+        "良率管理EDA",
+        "AI-TPG",
+        "WAT测试设备",
+        "硅光设计软件",
+        "半导体数据分析"
+      ],
+      "subfield": "良率EDA与WAT测试设备",
+      "companyProfile": "公司主营EDA软件授权、WAT电性测试设备和半导体数据分析服务，不是纯软件企业。产品用于晶圆制造良率提升、工艺开发、电性测试及硅光设计，客户主要为境内晶圆厂和芯片设计企业。",
+      "coreProducts": "产品包括良率管理与工艺开发EDA、AI测试图形生成工具、LUCEDA硅光设计软件及PDK、WAT电性测试设备和数据分析服务，形成软件、测试硬件与服务协同的产品结构。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年境内收入7.1289亿元，占97.00%；境外收入0.2208亿元，占3.00%。区域比例按营业收入口径，包含软件授权、测试设备及服务。",
+      "chainPosition": "直接上游为软件开发、计算平台及测试设备零部件供应；直接下游为晶圆制造、芯片设计和硅光研发客户；终端用于集成电路及硅光器件。",
+      "customerTypes": "晶圆制造企业、芯片设计公司、IDM及硅光研发客户，公开认可不等于AI客户认定。",
+      "competitors": {
+        "domestic": [
+          "华大九天",
+          "概伦电子"
+        ],
+        "overseas": [
+          "新思科技",
+          "铿腾电子",
+          "西门子EDA"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入7.3498亿元，归母净利润0.8869亿元；软件开发及授权收入2.7810亿元，占37.84%，测试设备及配件收入4.5332亿元，占61.68%，硬件为最大收入构成。",
+      "upstreamDependencies": "直接上游为软件开发、计算平台及测试设备零部件供应。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "AI-TPG通过学习版图特征生成测试图形，属于AI方法在制造EDA中的应用；良率管理软件和WAT设备服务工艺开发，LUCEDA硅光软件及PDK可支持硅光设计。上述产品已形成经营业务，但未披露AI功能、AI芯片或硅光专项收入和订单。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "华力、卓胜微、格科微等（供应商奖项或客户认可披露，非AI客户认定）",
+      "focus": "跟踪软件授权与WAT设备收入结构、AI-TPG和良率工具客户采用；持续关注并跟踪LUCEDA硅光软件及PDK整合、商业授权和软硬件协同交付",
+      "risks": "2025年前五名客户销售占比72.37%、第一大客户36.66%，采购波动影响较大；研发费用率较高，硅光业务整合和商业化仍需持续投入并验证回报",
+      "dataAsOf": "2026-08-29",
+      "sources": [
+        {
+          "title": "广立微2025年年度报告",
+          "publisher": "广立微",
+          "date": "2026-04-23",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225153967.PDF",
+          "quote": "基于AI的测试图形生成工具AI-TPG……通过学习已有的版图图形特征，训练AI模型，批量生成满足设计规则和图形多样性要求的pattern……"
+        },
+        {
+          "title": "广立微2026年半年度报告",
+          "publisher": "广立微",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225528604.PDF",
+          "quote": "本期报告期，公司研发费用额为17,000.74万元，占营业收入的49.85%，同比增长幅度为18.01%。"
+        }
+      ],
+      "unverified": "但未披露AI功能、AI芯片或硅光专项收入和订单。"
+    },
+    {
+      "name": "芯原股份",
+      "code": "688521.SH",
+      "layerId": "chips",
+      "segmentId": "chip-eda",
+      "relatedSegments": [
+        "chip-design"
+      ],
+      "productTags": [
+        "NPU IP",
+        "GPU IP",
+        "VPU及DSP IP",
+        "芯片定制设计",
+        "芯片量产服务"
+      ],
+      "subfield": "半导体IP与芯片定制",
+      "companyProfile": "公司主营半导体IP授权、特许权使用费及一站式芯片定制与量产服务，IP覆盖GPU、NPU、VPU、DSP等处理器。产品用于AI计算、数据处理、汽车电子和物联网等芯片，服务境内外芯片设计及系统厂商。",
+      "coreProducts": "核心产品包括GPU、NPU、VPU、DSP等处理器IP及接口IP，并提供从芯片架构、设计实现到晶圆制造和封测协同的一站式定制服务，收入含授权、特许权、设计和量产。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内外均有",
+      "customerRegionBasis": "2025年主营业务收入中，境内21.2340亿元、境外10.2501亿元，分别约占67.45%和32.55%；区域口径涵盖IP授权、设计和量产业务。",
+      "chainPosition": "直接上游为EDA工具、外部晶圆制造和封装测试产能；直接下游为芯片设计公司、系统厂商及整机企业；终端用于AI ASIC、数据处理和智能终端。",
+      "customerTypes": "境内外芯片设计公司、系统厂商及终端设备企业，具体AI算力客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "灿芯股份",
+          "芯动科技"
+        ],
+        "overseas": [
+          "Arm",
+          "新思科技",
+          "铿腾电子"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入31.524亿元，归母净利润亏损5.278亿元；IP授权收入6.7125亿元、特许权收入1.1091亿元，芯片设计收入8.7656亿元，量产业务收入14.8968亿元。",
+      "upstreamDependencies": "一站式芯片定制量产依赖外部晶圆制造、封装测试产能及交付排期",
+      "aiRelationType": "自研产品",
+      "relationDescription": "NPU、GPU等IP及定制设计服务可直接用于AI ASIC。2025年AI算力相关芯片设计收入6.37亿元，占设计业务73%，AI算力相关收入占公司收入64.43%；截至2026年8月17日新签订单中AI占90%，订单尚非收入，转化需要周期。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "2025年AI算力相关芯片设计收入6.37亿元，占芯片设计业务73%；2026年1月1日至8月17日新签订单151.42亿元，其中AI算力相关订单占90%，订单尚未确认收入。",
+      "customers": "未披露",
+      "focus": "跟踪AI ASIC设计收入、IP授权和量产收入转化及亏损收窄；持续关注并跟踪新签订单和在手订单的结构、执行进度，严格区分订单与已确认收入",
+      "risks": "2025年及2026年上半年持续亏损，研发投入和业务结构影响利润修复；订单通常需6至18个月、设计项目约9至12个月转化，外部晶圆厂排期可能延后交付",
+      "dataAsOf": "2026-08-18",
+      "sources": [
+        {
+          "title": "芯原股份2025年年度报告",
+          "publisher": "芯原股份",
+          "date": "2026-03-31",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-31/688521_20260331_3EIR.pdf",
+          "quote": "2025年，公司AI算力相关芯片设计收入6.37亿元，占芯片设计业务73%；AI算力相关收入占公司收入64.43%。"
+        },
+        {
+          "title": "芯原股份2026年半年度报告",
+          "publisher": "芯原股份",
+          "date": "2026-08-18",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-18/688521_20260818_Z69K.pdf",
+          "quote": "2026年1月1日至2026年8月17日，公司新签订单进一步增长至151.42亿元，AI算力相关订单占比90%，数据处理领域订单占比89%。上述订单具备明确转化预期，但收入转化需要一定时间周期。"
+        }
+      ],
+      "unverified": "AI算力相关订单尚非收入，订单转化、交付及收入确认节奏需持续核验。"
+    }
+  ],
+  "industryReferences": [],
+  "excluded": []
+}

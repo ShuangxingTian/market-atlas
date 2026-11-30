@@ -1,0 +1,819 @@
+{
+  "scope": "A股半导体自主可控新增公司",
+  "asOf": "2026-06-30",
+  "aShareCompanies": [
+    {
+      "name": "兆易创新",
+      "code": "603986.SH",
+      "layerId": "semi-design",
+      "segmentId": "design-memory",
+      "relatedSegments": [
+        "design-digital",
+        "design-analog"
+      ],
+      "productTags": [
+        "NOR Flash",
+        "利基型DRAM",
+        "32位MCU"
+      ],
+      "subfield": "专用型存储与通用MCU",
+      "searchAliases": [],
+      "companyProfile": "兆易创新采用Fabless模式，产品覆盖专用型存储器、微控制器、传感器和模拟芯片。存储包括NOR Flash、SLC NAND Flash和利基型DRAM，应用覆盖工业、汽车、消费、PC及服务器。",
+      "coreProducts": "NOR Flash、SLC NAND Flash、DDR3L/DDR4/LPDDR4等利基型DRAM，基于ARM和RISC-V内核的32位通用MCU，以及传感器和模拟产品。",
+      "ecosystemTags": [
+        "国产存储芯片",
+        "国产MCU",
+        "Fabless"
+      ],
+      "customerRegion": "境外为主",
+      "customerRegionBasis": "2025年报主营业务分地区：中国大陆收入27.87亿元，中国香港43.20亿元，另有其他境外地区，故判境外为主；地区口径不代表终端客户国籍。",
+      "chainPosition": "上游为晶圆代工、封测和EDA/IP供应商；公司完成芯片设计与销售；下游为工业、汽车、消费、PC、服务器和网络通信客户。",
+      "customerTypes": "工业控制、汽车电子、消费电子、PC与服务器、网络通信及物联网客户。",
+      "competitors": {
+        "domestic": [
+          "北京君正",
+          "普冉股份",
+          "东芯股份"
+        ],
+        "overseas": [
+          "旺宏电子",
+          "华邦电子",
+          "英飞凌"
+        ]
+      },
+      "businessSnapshot": "2025年营收92.03亿元，同比增长25.12%，归母净利润16.48亿元，同比增长49.47%。2026年上半年营收115.66亿元，同比增长178.67%，归母净利润68.57亿元；需结合年报分析其中非经常性因素。",
+      "upstreamDependencies": "依赖晶圆代工、封装测试、EDA工具和IP授权；产品放量与存储价格、代工产能和供应链稳定性相关。",
+      "aiRelationType": "Fabless芯片设计",
+      "relationDescription": "公司以专用型存储和MCU为核心，属于国产芯片产品供给环节。自主可控价值取决于产品性能、车规与工规验证、客户导入和持续供货，不能将存储周期上涨全部解释为国产替代。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "工业、汽车、消费、PC与服务器、网络通信和物联网客户；具体客户收入未完整披露",
+      "focus": "①利基型DRAM与NOR Flash价量和产品结构；②车规、工规MCU及存储导入；③晶圆代工和封测保障。",
+      "risks": "存储价格周期和代工产能会影响盈利弹性；2026年上半年利润增幅显著高于收入，需拆分经常性与非经常性贡献。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未按国产替代用途单列收入；地区收入不等于终端客户或供应链国籍。",
+      "sources": [
+        {
+          "title": "兆易创新2025年年度报告",
+          "publisher": "兆易创新科技集团股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225061352.PDF",
+          "quote": "公司主要业务为存储器、微控制器、传感器和模拟芯片的研发、技术支持和销售。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "兆易创新科技集团股份有限公司",
+          "date": "2026-08-19",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF",
+          "quote": "报告期内，公司经营情况持续向好，实现营业收入人民币 115.66 亿元，同比增长 178.67%；"
+        }
+      ]
+    },
+    {
+      "name": "豪威集团",
+      "code": "603501.SH",
+      "layerId": "semi-design",
+      "segmentId": "design-analog",
+      "relatedSegments": [
+        "design-digital"
+      ],
+      "productTags": [
+        "CMOS图像传感器",
+        "显示解决方案",
+        "模拟芯片"
+      ],
+      "subfield": "图像传感与模拟芯片",
+      "searchAliases": [
+        "韦尔股份"
+      ],
+      "companyProfile": "豪威集团原证券简称韦尔股份，半导体设计业务聚焦图像传感器、显示和模拟解决方案，另有半导体代理销售。产品覆盖汽车、手机、安防、医疗、工业与机器视觉。",
+      "coreProducts": "CMOS图像传感器、CameraCubeChip、显示驱动与触控方案、电源管理和模拟芯片，并提供电子元器件代理销售。",
+      "ecosystemTags": [
+        "国产CIS",
+        "汽车芯片",
+        "Fabless"
+      ],
+      "customerRegion": "境外为主",
+      "customerRegionBasis": "2025年报主营业务境内57.53亿元、境外230.62亿元，境外约占80.04%，故判境外为主；含半导体设计与代理销售。",
+      "chainPosition": "上游为晶圆代工、封测和IP供应商；公司从事芯片设计与销售，并有代理业务；下游为汽车、手机、安防、医疗和工业客户。",
+      "customerTypes": "汽车整车及Tier 1、智能手机、安防、医疗、工业与机器视觉客户。",
+      "competitors": {
+        "domestic": [
+          "思特威",
+          "格科微",
+          "圣邦股份"
+        ],
+        "overseas": [
+          "索尼",
+          "安森美",
+          "三星电子"
+        ]
+      },
+      "businessSnapshot": "2025年营收288.55亿元，其中半导体设计产品销售238.00亿元、代理销售49.05亿元。2026年上半年营收140.25亿元，归母净利润12.20亿元；设计销售收入106.71亿元，同比下降7.79%。",
+      "upstreamDependencies": "设计业务依赖晶圆代工、封装测试与先进光学及封装能力；代理业务还受原厂授权和供应链影响。",
+      "aiRelationType": "Fabless芯片设计/代理",
+      "relationDescription": "CIS和模拟芯片是公司自主产品核心，汽车与机器视觉是重要应用。评价自主可控应优先采用设计业务收入，不把代理销售收入视为自研芯片收入。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "汽车、手机、安防、医疗和工业客户；具体头部客户收入未完整披露",
+      "focus": "①高端手机与汽车CIS产品组合；②设计销售与代理销售结构变化；③先进晶圆和封装供应。",
+      "risks": "2026年上半年设计销售收入和归母利润承压；代理业务占比上升会稀释整体毛利率，整体营收不能代表自研产品表现。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列国产替代收入；代理销售不是自研芯片收入，地区结构含两类业务。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "豪威集成电路（集团）股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF",
+          "quote": "公司半导体设计业务聚焦图像传感器解决方案、显示解决方案、模拟解决方案三大核心板块。"
+        },
+        {
+          "title": "2026年半年度报告全文",
+          "publisher": "豪威集成电路（集团）股份有限公司",
+          "date": "2026-08-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225498523.PDF",
+          "quote": "公司 2026 年上半年半导体设计销售业务收入106.71 亿元，占营业收入的 76.09%，较上年同期减少 7.79%。"
+        }
+      ]
+    },
+    {
+      "name": "卓胜微",
+      "code": "300782.SZ",
+      "layerId": "semi-design",
+      "segmentId": "design-rf",
+      "relatedSegments": [
+        "semi-manufacturing"
+      ],
+      "productTags": [
+        "射频前端模组",
+        "射频滤波器",
+        "L-PAMiD"
+      ],
+      "subfield": "射频前端芯片与模组",
+      "searchAliases": [],
+      "companyProfile": "卓胜微聚焦射频前端芯片和模组，产品包括开关、低噪声放大器、滤波器、功率放大器及高集成度模组。公司正向Fab-Lite模式转型，结合自建产线与委外加工。",
+      "coreProducts": "射频开关、LNA、功率放大器、滤波器、双工器及L-PAMiD等射频前端模组，并建设滤波器和射频工艺平台。",
+      "ecosystemTags": [
+        "国产射频前端",
+        "Fab-Lite",
+        "消费电子芯片"
+      ],
+      "customerRegion": "境外为主",
+      "customerRegionBasis": "2025年报境内收入10.02亿元、占26.88%，境外27.24亿元、占73.12%，故判境外为主；地区口径不等于终端品牌国籍。",
+      "chainPosition": "上游为晶圆、化合物半导体材料、封测及设备；公司设计并部分制造射频产品；下游为手机和其他智能终端厂商。",
+      "customerTypes": "智能手机、移动终端和物联网设备厂商；具体客户及单机价值未完整披露。",
+      "competitors": {
+        "domestic": [
+          "唯捷创芯",
+          "慧智微",
+          "昂瑞微"
+        ],
+        "overseas": [
+          "博通",
+          "Qorvo",
+          "Skyworks"
+        ]
+      },
+      "businessSnapshot": "2025年营收37.26亿元，同比下降16.96%，归母净利润亏损2.93亿元。2026年上半年营收18.10亿元，同比增长6.20%，归母净利润亏损3.71亿元，Fab-Lite转型投入仍在影响盈利。",
+      "upstreamDependencies": "依赖射频晶圆、滤波器制造、封装测试及关键设备材料；自建产线良率、利用率和供应转化是成本关键。",
+      "aiRelationType": "芯片设计/部分制造",
+      "relationDescription": "射频前端是终端通信的关键芯片环节，全国产链L-PAMiD出货体现产品进展。但自主可控需同时验证滤波器、模组性能、量产良率和盈利，而不是只看产能建设。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "手机和智能终端厂商；具体客户与模组订单金额未完整披露",
+      "focus": "①全国产链L-PAMiD放量；②自建滤波器产线良率和利用率；③高集成模组收入占比。",
+      "risks": "2025年及2026年上半年连续亏损；行业竞争、消费电子需求、产能折旧和原材料交付均可能压制盈利。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未披露全国产链产品独立收入和具体客户；境外收入不等同于海外终端品牌敞口。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "江苏卓胜微电子股份有限公司",
+          "date": "2026-04-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225220151.PDF",
+          "quote": "营业收入（元） 3,726,094,578.61 4,486,931,811.79 -16.96% 4,378,236,624.12"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "江苏卓胜微电子股份有限公司",
+          "date": "2026-08-26",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225506703.PDF",
+          "quote": "报告期内，公司 2026年半年度实现营业收入18.10亿元，较去年同期上升6.20%，归属于上市公司股东的净利润-3.71亿元，较去年同期下降151.53%。"
+        }
+      ]
+    },
+    {
+      "name": "圣邦股份",
+      "code": "300661.SZ",
+      "layerId": "semi-design",
+      "segmentId": "design-analog",
+      "relatedSegments": [
+        "design-power"
+      ],
+      "productTags": [
+        "信号链",
+        "电源管理",
+        "车规模拟芯片"
+      ],
+      "subfield": "高性能模拟集成电路",
+      "searchAliases": [],
+      "companyProfile": "圣邦股份专注高性能模拟集成电路研发与销售，信号链和电源管理构成产品双支柱，并拓展传感器。公司产品型号众多，覆盖工业能源、汽车、网络计算和消费电子。",
+      "coreProducts": "运算放大器、ADC/DAC、模拟前端、接口和电压基准，以及LDO、DC/DC、PMU、电池管理、驱动芯片和部分传感器。",
+      "ecosystemTags": [
+        "国产模拟芯片",
+        "信号链",
+        "电源管理"
+      ],
+      "customerRegion": "境内境外兼有",
+      "customerRegionBasis": "公司产品面向国内外工业、汽车、网络计算和消费电子客户；本档案未用单一地区收入推断客户国籍或自主可控收入。",
+      "chainPosition": "上游为晶圆代工和封测厂；公司从事模拟芯片设计与销售；下游为工业、汽车、网络计算和消费电子客户。",
+      "customerTypes": "工业与能源、汽车、网络与计算、数据中心和消费电子客户。",
+      "competitors": {
+        "domestic": [
+          "纳芯微",
+          "思瑞浦",
+          "艾为电子"
+        ],
+        "overseas": [
+          "德州仪器",
+          "亚德诺",
+          "英飞凌"
+        ]
+      },
+      "businessSnapshot": "2025年营收38.98亿元，同比增长16.46%，归母净利润5.47亿元，同比增长9.36%。2026年上半年营收25.95亿元，同比增长42.70%，归母净利润4.20亿元，同比增长109.28%。",
+      "upstreamDependencies": "依赖晶圆代工、封装测试和IP/EDA；模拟芯片竞争还取决于长期产品积累、应用支持和质量一致性。",
+      "aiRelationType": "Fabless芯片设计",
+      "relationDescription": "信号链和电源管理是国产模拟芯片的重要补短板方向。公司产品广度和收入规模提供商业化基础，但自主可控仍需观察高端产品占比、车规认证与客户持续导入。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "工业、汽车、网络计算、数据中心和消费电子客户；具体客户未完整披露",
+      "focus": "①高端信号链和电源管理新品占比；②汽车与数据中心客户导入；③毛利率和库存结构。",
+      "risks": "模拟芯片品类多、竞争者强，需求复苏和新品放量不一定同步；整体营收未按国产替代用途拆分。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列国产替代收入、具体客户和各产品盈利贡献。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "圣邦微电子（北京）股份有限公司",
+          "date": "2026-03-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045012.PDF",
+          "quote": "公司是专注于高性能、高品质模拟集成电路研发与销售的高新技术企业，提供品类广泛、差异化的通用型和特定应用优化模拟集成电路产品组合，包括模拟信号和混合信号产品，涵盖了信号链、电源管理以及传感器等领域。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "圣邦微电子（北京）股份有限公司",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531990.PDF",
+          "quote": "报告期内，公司经营状况稳定，实现营业收入 259,542.56 万元，同比增加 42.70%；"
+        }
+      ]
+    },
+    {
+      "name": "纳芯微",
+      "code": "688052.SH",
+      "layerId": "semi-design",
+      "segmentId": "design-analog",
+      "relatedSegments": [
+        "design-power"
+      ],
+      "productTags": [
+        "传感器",
+        "隔离与接口",
+        "电源管理"
+      ],
+      "subfield": "车规与工业模拟混合信号芯片",
+      "searchAliases": [],
+      "companyProfile": "纳芯微围绕应用场景开发传感器、信号链和电源管理产品，重点服务汽车、泛能源和消费电子。产品包括隔离、接口、驱动、供电和磁传感等模拟及混合信号芯片。",
+      "coreProducts": "数字隔离器、隔离接口与驱动、传感器信号调理ASIC、磁传感器、压力传感器、电源管理和电机驱动芯片。",
+      "ecosystemTags": [
+        "国产模拟芯片",
+        "汽车芯片",
+        "工业芯片"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报主营业务境内29.47亿元、境外4.09亿元，境内约占87.81%，故判国内为主；未按自主可控用途拆分。",
+      "chainPosition": "上游为晶圆代工与封测；公司进行模拟混合信号芯片设计；下游为汽车、光储、工业自动化、服务器电源和消费电子。",
+      "customerTypes": "汽车电子、光伏储能、工业自动化、服务器电源和消费电子客户。",
+      "competitors": {
+        "domestic": [
+          "圣邦股份",
+          "思瑞浦",
+          "杰华特"
+        ],
+        "overseas": [
+          "德州仪器",
+          "亚德诺",
+          "英飞凌"
+        ]
+      },
+      "businessSnapshot": "2025年营收33.68亿元，同比增长71.80%，归母净利润亏损2.29亿元。2026年上半年营收25.40亿元，同比增长66.73%，归母净利润0.68亿元，实现扭亏但扣非仍亏损0.48亿元。",
+      "upstreamDependencies": "依赖晶圆代工、封测和车规质量认证体系；研发投入、并购整合与产品放量共同影响利润。",
+      "aiRelationType": "Fabless芯片设计",
+      "relationDescription": "公司围绕汽车与工业场景提供国产模拟混合信号芯片，产品和客户放量已形成规模收入。服务器电源需求是新增驱动之一，但不能将全部营收归为算力或国产替代收入。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "汽车、光储、工业、服务器电源与消费客户；具体客户收入未完整披露",
+      "focus": "①汽车和服务器电源产品放量；②磁传感器等产品协同；③扣非盈利与并购整合。",
+      "risks": "2025年仍亏损，2026年上半年扣非尚未转正；高增长伴随研发、整合及价格竞争压力。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列自主可控或AI服务器芯片收入，需避免按应用场景简单归类。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "苏州纳芯微电子股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059424.PDF",
+          "quote": "公司专注于围绕下游应用场景组织产品开发，聚焦传感器、信号链和电源管理三大产品方向，"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "苏州纳芯微电子股份有限公司",
+          "date": "2026-08-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225521832.PDF",
+          "quote": "1. 报告期内，公司实现营业收入 254,041.92 万元，同比增长 66.73%。"
+        }
+      ]
+    },
+    {
+      "name": "斯达半导",
+      "code": "603290.SH",
+      "layerId": "semi-design",
+      "segmentId": "design-power",
+      "relatedSegments": [
+        "semi-manufacturing"
+      ],
+      "productTags": [
+        "IGBT模块",
+        "SiC MOSFET",
+        "车规功率芯片"
+      ],
+      "subfield": "IGBT与SiC功率半导体",
+      "searchAliases": [],
+      "companyProfile": "斯达半导从事IGBT、SiC等功率半导体芯片和模块的设计、生产与销售，采用Fabless与IDM结合模式。产品主要服务新能源汽车、新能源发电、工业控制和白色家电。",
+      "coreProducts": "IGBT芯片及模块、SiC MOSFET、GaN HEMT、快恢复二极管，并拓展汽车和工业MCU及栅极驱动IC。",
+      "ecosystemTags": [
+        "国产功率半导体",
+        "车规芯片",
+        "SiC"
+      ],
+      "customerRegion": "亚洲地区为主",
+      "customerRegionBasis": "2025年报主营业务亚洲地区收入37.07亿元，占总营收约92.39%；该口径包含亚洲多国，不能直接等同于中国大陆收入。",
+      "chainPosition": "上游为晶圆代工、功率芯片产线、封装材料和设备；公司设计并制造功率芯片和模块；下游为新能源车、光储和工业客户。",
+      "customerTypes": "新能源汽车、新能源发电与储能、工业控制、变频家电及数据中心电源客户。",
+      "competitors": {
+        "domestic": [
+          "士兰微",
+          "时代电气",
+          "扬杰科技"
+        ],
+        "overseas": [
+          "英飞凌",
+          "三菱电机",
+          "安森美"
+        ]
+      },
+      "businessSnapshot": "2025年营收40.12亿元，同比增长18.34%，IGBT模块占主营收入83.69%。2026年上半年营收19.28亿元，同比下降0.41%，归母净利润0.65亿元，同比下降76.40%。",
+      "upstreamDependencies": "晶圆制造采用外协与自有产线结合，模块依赖封装材料、基板和设备；车规与SiC项目验证周期较长。",
+      "aiRelationType": "功率芯片设计/制造",
+      "relationDescription": "IGBT和SiC模块是电能转换核心部件，公司具备芯片到模块能力。自主可控主要看车规和工业客户量产、产线良率与产品成本，AI服务器电源只是新增应用之一。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "新能源汽车、光储、工业和家电客户；具体客户及新项目订单未完整披露",
+      "focus": "①车规SiC MOSFET主驱交付；②IGBT模块价格与成本；③自建芯片产线利用率。",
+      "risks": "2026年上半年利润显著下滑，原材料成本、产品价格和需求波动仍在压制盈利；新兴应用不能替代主业判断。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列自主可控或AI电源收入；亚洲地区收入不能视为中国大陆收入。",
+      "sources": [
+        {
+          "title": "斯达半导体股份有限公司2025年年度报告",
+          "publisher": "斯达半导体股份有限公司",
+          "date": "2026-04-30",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264305.PDF",
+          "quote": "公司主营业务是以 IGBT、SiC 为主的功率半导体芯片和模块的设计研发、生产及销售。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "斯达半导体股份有限公司",
+          "date": "2026-08-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225496801.PDF",
+          "quote": "报告期内，公司实现营业收入 192,775.12 万元，较 2025 年同期下降 0.41%；实现归属于上 市公司股东的净利润 6,500.05 万元，较去年同期下降 76.40%；"
+        }
+      ]
+    },
+    {
+      "name": "士兰微",
+      "code": "600460.SH",
+      "layerId": "semi-design",
+      "segmentId": "design-power",
+      "relatedSegments": [
+        "semi-manufacturing",
+        "design-analog"
+      ],
+      "productTags": [
+        "IDM",
+        "IPM模块",
+        "MEMS与MCU"
+      ],
+      "subfield": "综合型IDM与功率器件",
+      "searchAliases": [],
+      "companyProfile": "士兰微是综合型半导体IDM企业，覆盖硅基集成电路、分立器件和化合物半导体产品的设计、制造和封装。产品包括IPM、MEMS、MCU、模拟电路及SiC、GaN器件。",
+      "coreProducts": "IPM模块、功率分立器件、MEMS传感器、32位MCU、车规模拟电路、ASIC和SoC，以及LED、SiC和GaN器件。",
+      "ecosystemTags": [
+        "国产IDM",
+        "功率半导体",
+        "汽车与工业芯片"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报主营业务境内125.57亿元，总营收130.52亿元，境内收入占绝对多数，故判国内为主；含集成电路、分立器件和LED。",
+      "chainPosition": "上游为半导体材料、设备与零部件；公司自有设计、晶圆制造和封装能力；下游为汽车、白电、工业、服务器和消费电子。",
+      "customerTypes": "汽车、大型白电、服务器、高端消费、工业与新能源客户。",
+      "competitors": {
+        "domestic": [
+          "斯达半导",
+          "华润微",
+          "扬杰科技"
+        ],
+        "overseas": [
+          "英飞凌",
+          "安森美",
+          "意法半导体"
+        ]
+      },
+      "businessSnapshot": "2025年营收130.52亿元，归母净利润3.99亿元；集成电路收入49.24亿元，同比增长约20%。2026年上半年营收72.62亿元，归母净利润5.16亿元；集成电路收入29.76亿元，同比增长约16%。",
+      "upstreamDependencies": "IDM模式依赖自有产线设备、材料、工艺和良率，资本开支与折旧较大；不同尺寸硅线和化合物产线协同是关键。",
+      "aiRelationType": "IDM设计制造",
+      "relationDescription": "公司同时具备芯片设计、制造和封装能力，是本土IDM代表。集成电路收入只是整体的一部分，评估自主可控需分别观察功率、模拟、MEMS和化合物产品，而非使用总营收替代。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "汽车、白电、服务器、工业、新能源和消费电子客户；具体客户未完整披露",
+      "focus": "①车规功率和模拟产品导入；②SiC/GaN产线进展；③集成电路与分立器件盈利结构。",
+      "risks": "IDM资本开支和折旧压力较高，产品组合复杂；整体营收包含LED等业务，不能全部视为集成电路或功率芯片。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列国产替代收入；集成电路、分立器件和LED口径需分别使用。",
+      "sources": [
+        {
+          "title": "杭州士兰微电子股份有限公司2025年年度报告",
+          "publisher": "杭州士兰微电子股份有限公司",
+          "date": "2026-04-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF",
+          "quote": "经过二十多年的发展，公司已成为国内主要的综合型半导体设计与制造（IDM）企业之一。"
+        },
+        {
+          "title": "杭州士兰微电子股份有限公司2026年半年度报告",
+          "publisher": "杭州士兰微电子股份有限公司",
+          "date": "2026-08-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+          "quote": "2026 年上半年，公司集成电路的营业收入为 29.76 亿元，较去年同期增长约 16%。"
+        }
+      ]
+    },
+    {
+      "name": "北京君正",
+      "code": "300223.SZ",
+      "layerId": "semi-design",
+      "segmentId": "design-memory",
+      "relatedSegments": [
+        "design-digital",
+        "design-analog"
+      ],
+      "productTags": [
+        "车规存储",
+        "计算芯片",
+        "模拟与互联"
+      ],
+      "subfield": "车规存储与端侧计算芯片",
+      "searchAliases": [],
+      "companyProfile": "北京君正产品覆盖存储、计算、模拟与互联芯片。存储和模拟互联主要面向汽车、工业、医疗和通信，计算芯片面向智能安防、物联网与消费电子，兼具全球业务布局。",
+      "coreProducts": "DRAM、SRAM、Flash等存储芯片，智能视频和物联网SoC，以及车规LED驱动、互联和模拟芯片。",
+      "ecosystemTags": [
+        "国产车规存储",
+        "端侧SoC",
+        "全球芯片业务"
+      ],
+      "customerRegion": "境外为主",
+      "customerRegionBasis": "2025年报主营业务境内8.13亿元、占17.15%，境外39.19亿元、占82.67%，故判境外为主；地区不等于最终品牌国籍。",
+      "chainPosition": "上游为晶圆代工与封测；公司进行芯片设计和销售；下游为汽车、工业、医疗、通信、安防和物联网客户。",
+      "customerTypes": "汽车电子、工业制造、医疗、通信、智能安防和消费物联网客户。",
+      "competitors": {
+        "domestic": [
+          "兆易创新",
+          "瑞芯微",
+          "全志科技"
+        ],
+        "overseas": [
+          "美光科技",
+          "华邦电子",
+          "瑞萨电子"
+        ]
+      },
+      "businessSnapshot": "2025年营收47.41亿元，同比增长12.54%，归母净利润3.76亿元，同比增长2.74%。2026年上半年营收39.57亿元，同比增长75.95%，归母净利润11.98亿元，同比增长489.59%。",
+      "upstreamDependencies": "依赖晶圆代工、封装测试及全球供应链；车规和工规产品需长周期质量验证，存储业务还受价格周期影响。",
+      "aiRelationType": "Fabless芯片设计",
+      "relationDescription": "车规存储和计算SoC构成国产芯片供给的一部分。公司境外收入较高，体现全球化业务而非单纯国内替代；需分别跟踪存储周期、汽车需求和端侧计算产品。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "汽车、工业、医疗、通信、安防与物联网客户；具体客户收入未完整披露",
+      "focus": "①车规和工业存储需求；②计算芯片端侧算力升级；③存储价格与利润增长质量。",
+      "risks": "存储周期和境外业务波动较大；2026年上半年利润高增需结合价格、产品结构和同期基数分析。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未按国产替代用途拆分收入；境外收入不代表海外最终客户全部贡献。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "北京君正集成电路股份有限公司",
+          "date": "2026-03-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045085.PDF",
+          "quote": "公司主要产品线为存储芯片、计算芯片和模拟与互联芯片，其中存储芯片主要面向汽车、工业等领域，"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "北京君正集成电路股份有限公司",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524759.PDF",
+          "quote": "营业收入（元） 3,957,263,444.21 2,249,112,381.32 75.95%"
+        }
+      ]
+    },
+    {
+      "name": "新莱应材",
+      "code": "300260.SZ",
+      "layerId": "semi-parts",
+      "segmentId": "parts-vacuum-gas",
+      "relatedSegments": [
+        "semi-equipment",
+        "semi-materials"
+      ],
+      "productTags": [
+        "高洁净真空系统",
+        "高纯气体传输",
+        "真空阀与管件"
+      ],
+      "subfield": "半导体高洁净流体系统组件",
+      "searchAliases": [],
+      "companyProfile": "新莱应材生产洁净、高纯及超高纯应用材料，半导体相关产品包括真空系统和高纯气体传输组件。公司同时服务生物医药和食品包装，整体营收不能视为半导体收入。",
+      "coreProducts": "真空管件、真空阀、法兰、金属波纹管和高纯气体传输组件，并生产生物医药洁净材料、食品无菌包装和灌装设备。",
+      "ecosystemTags": [
+        "国产半导体零部件",
+        "高洁净流体",
+        "真空与气体系统"
+      ],
+      "customerRegion": "国内为主，兼有海外",
+      "customerRegionBasis": "2025年报国内收入22.45亿元、占74.88%，国外7.53亿元、占25.12%，故判国内为主；地区数据含食品、医药和半导体业务。",
+      "chainPosition": "上游为不锈钢、特种合金和精密加工；公司生产高洁净流体组件；下游为半导体设备商、晶圆厂及医药食品客户。",
+      "customerTypes": "半导体设备与泛半导体设备商、晶圆厂、医药和食品客户。",
+      "competitors": {
+        "domestic": [
+          "正帆科技",
+          "富创精密",
+          "江丰电子"
+        ],
+        "overseas": [
+          "VAT",
+          "世伟洛克",
+          "富士金"
+        ]
+      },
+      "businessSnapshot": "2025年营收29.98亿元，同比增长5.22%，归母净利润1.75亿元，同比下降22.66%。2026年上半年营收15.46亿元，同比增长9.69%，归母净利润1.00亿元，同比下降7.52%。",
+      "upstreamDependencies": "依赖高洁净不锈钢、精密加工、焊接、清洗和表面处理；半导体级产品需要纯度、真空和颗粒控制验证。",
+      "aiRelationType": "核心零部件供应",
+      "relationDescription": "高洁净真空与气体组件直接服务半导体设备和厂务系统，属于设备上游支撑。公司还经营食品和生物医药业务，因此自主可控分析必须拆分泛半导体产品收入和客户验证。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "半导体设备商、晶圆厂及医药食品客户；具体半导体客户和订单未完整披露",
+      "focus": "①半导体真空与气体组件客户验证；②泛半导体业务占比；③海外产能与高洁净加工能力。",
+      "risks": "整体营收含大量非半导体业务，2025年和2026年上半年利润承压；行业扩产不一定同步转化为公司订单。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "半导体独立收入、订单和客户未完整拆分；总营收及地区数据均为混合口径。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "昆山新莱洁净应用材料股份有限公司",
+          "date": "2026-04-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225215794.PDF",
+          "quote": "新莱应材主营业务之一为洁净应用材料和高纯及超高纯应用材料的研发、生产与销售，产品主要应用于泛半导体、生物医药和食品安全等业务领域。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "昆山新莱洁净应用材料股份有限公司",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526443.PDF",
+          "quote": "营业收入（元） 1,545,836,236.66 1,409,314,587.27 9.69%"
+        }
+      ]
+    },
+    {
+      "name": "正帆科技",
+      "code": "688596.SH",
+      "layerId": "semi-parts",
+      "segmentId": "parts-vacuum-gas",
+      "relatedSegments": [
+        "semi-equipment",
+        "semi-materials"
+      ],
+      "productTags": [
+        "高纯介质供应系统",
+        "Gas Box",
+        "石英与碳化硅零件"
+      ],
+      "subfield": "高纯工艺系统与设备零组件",
+      "searchAliases": [],
+      "companyProfile": "正帆科技提供高纯工艺介质供应系统、电子气体和湿化学品，并拓展半导体设备零组件。零组件覆盖气体化学品输送模组、高纯石英和碳化硅产品，服务刻蚀与沉积设备。",
+      "coreProducts": "高纯气体和湿化学品供应系统、LDS、Scrubber、Chiller、Gas Box、气体化学品输送模组及石英、碳化硅零部件。",
+      "ecosystemTags": [
+        "国产半导体零部件",
+        "高纯工艺系统",
+        "电子材料"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报分地区以华东、华南等国内区域收入为主，兼有海外业务；该口径为公司整体，未按半导体零组件单独拆分。",
+      "chainPosition": "上游为金属材料、石英、碳化硅、阀门和精密加工；公司制造系统及零组件并供应材料；下游为设备商和晶圆厂。",
+      "customerTypes": "半导体工艺设备商、晶圆厂和泛半导体制造客户；披露部分产品通过国内外头部厂商验证。",
+      "competitors": {
+        "domestic": [
+          "新莱应材",
+          "富创精密",
+          "菲利华"
+        ],
+        "overseas": [
+          "Ichor",
+          "超科林",
+          "富士金"
+        ]
+      },
+      "businessSnapshot": "2025年营收49.16亿元，同比下降10.11%，归母净利润1.36亿元，同比下降74.17%。2026年上半年营收22.30亿元，同比增长10.56%，归母净利润亏损0.50亿元，零组件需求增长但盈利仍承压。",
+      "upstreamDependencies": "依赖精密加工、石英和碳化硅材料、阀门与控制系统；客户验证、项目定价和交付节奏影响收入与利润。",
+      "aiRelationType": "系统与核心零部件供应",
+      "relationDescription": "高纯介质系统和设备零组件直接进入晶圆厂及关键工艺设备供应链。2026年上半年收入增长部分来自零组件需求，但利润亏损说明国产替代放量不必然带来盈利改善。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "设备商与晶圆厂；年报披露相关产品通过TEL、KE、华虹集团等验证并形成供货",
+      "focus": "①半导体零组件收入和盈利拆分；②石英、碳化硅及Gas Box验证；③项目定价和交付改善。",
+      "risks": "2025年利润大幅下降，2026年上半年转亏；价格策略、项目延期和下游资本开支会影响利润兑现。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "半导体零组件独立收入和利润未完整拆分；整体营收还含系统和材料业务。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "上海正帆科技股份有限公司",
+          "date": "2026-04-18",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225119777.PDF",
+          "quote": "公司半导体设备零组件业务聚焦半导体工艺设备上游供应链，为刻蚀、沉积等关键工艺制程提供高精密零部件及模组。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "上海正帆科技股份有限公司",
+          "date": "2026-08-27",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510855.PDF",
+          "quote": "2026 年上半年，公司实现营业收入 22.3 亿元，同比增长 10.6%，主要原因为半导体设备零组 件市场需求增加；"
+        }
+      ]
+    },
+    {
+      "name": "富创精密",
+      "code": "688409.SH",
+      "layerId": "semi-parts",
+      "segmentId": "parts-precision",
+      "relatedSegments": [
+        "semi-equipment"
+      ],
+      "productTags": [
+        "工艺零部件",
+        "腔体与匀气盘",
+        "气体传输系统"
+      ],
+      "subfield": "半导体设备精密零组件",
+      "searchAliases": [],
+      "companyProfile": "富创精密为半导体设备提供机械及机电零组件和气体传输系统，产品包括腔体、内衬、匀气盘、阀体模组和气柜。相关产品已通过国内外龙头客户验证并实现量产。",
+      "coreProducts": "工艺和结构零部件、腔体与内衬、匀气盘、加热盘、真空阀体、腔体及阀体模组、气柜和气体管路。",
+      "ecosystemTags": [
+        "国产半导体零部件",
+        "精密制造",
+        "设备模组"
+      ],
+      "customerRegion": "境内境外兼有",
+      "customerRegionBasis": "公司产品通过国内外龙头客户验证并量产，具有境内外业务；本档案不以地区总额推断国产设备客户收入。",
+      "chainPosition": "上游为铝、不锈钢等金属材料和精密加工、表面处理；公司制造设备零组件；下游为国内外半导体设备商。",
+      "customerTypes": "国内外半导体和泛半导体设备制造商；具体客户收入结构未在档案中展开。",
+      "competitors": {
+        "domestic": [
+          "新莱应材",
+          "正帆科技",
+          "靖江先锋"
+        ],
+        "overseas": [
+          "Ichor",
+          "超科林",
+          "京鼎精密"
+        ]
+      },
+      "businessSnapshot": "2025年营收35.43亿元，同比增长16.58%，归母净利润亏损0.09亿元，前瞻投入压制利润。2026年上半年营收23.18亿元，同比增长34.45%，归母净利润1.34亿元，同比增长992.90%。",
+      "upstreamDependencies": "依赖金属材料、精密机械、焊接、特种表面处理和模组制造；产能布局、客户认证和订单转化决定经营杠杆。",
+      "aiRelationType": "核心零部件与模组供应",
+      "relationDescription": "精密零组件和气体传输系统是半导体设备国产化的直接上游。公司产品已量产并进入国内外客户，自主可控跟踪重点是客户结构、量产良率、产能利用率和持续盈利。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "国内外半导体设备龙头客户；具体客户名单和国产设备收入未完整披露",
+      "focus": "①国内外设备客户订单转化；②模组和气体系统占比；③新产能利用率和盈利质量。",
+      "risks": "2025年利润亏损，前期产能、研发和人才投入较大；客户集中、资本开支周期和折旧均可能影响盈利。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "未单列国产设备客户收入；整体产品还含泛半导体和其他领域。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "沈阳富创精密设备股份有限公司",
+          "date": "2026-04-30",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225265029.PDF",
+          "quote": "公司以大客户战略为核心，为客户提供半导体设备所需的机械及机电零组件和气体传输系统产品与服务。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "沈阳富创精密设备股份有限公司",
+          "date": "2026-08-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534968.PDF",
+          "quote": "营业收入 231,757.91 172,377.24 34.45"
+        }
+      ]
+    },
+    {
+      "name": "茂莱光学",
+      "code": "688502.SH",
+      "layerId": "semi-parts",
+      "segmentId": "parts-optics",
+      "relatedSegments": [
+        "semi-equipment"
+      ],
+      "productTags": [
+        "精密光学器件",
+        "半导体检测镜头",
+        "光学系统"
+      ],
+      "subfield": "半导体装备精密光学",
+      "searchAliases": [],
+      "companyProfile": "茂莱光学提供精密光学器件、镜头和系统，具备光机电算一体化能力。半导体产品用于检测和加工装备，同时服务生命科学、AR/VR检测、航空航天和无人驾驶等领域。",
+      "coreProducts": "高精度透镜、平片、棱镜、滤光片、半导体检测和加工镜头、光学模组及检测设备。",
+      "ecosystemTags": [
+        "国产精密光学",
+        "半导体检测",
+        "光学系统"
+      ],
+      "customerRegion": "境内境外兼有，境外略高",
+      "customerRegionBasis": "2025年报主营业务境内3.00亿元、境外3.91亿元，境外约占56.61%；地区口径包含半导体、生命科学和其他应用。",
+      "chainPosition": "上游为光学玻璃、晶体、镀膜材料和精密设备；公司制造光学器件、镜头和系统；下游为半导体装备及其他科技设备客户。",
+      "customerTypes": "半导体装备、生命科学、AR/VR检测、生物识别、航空航天和无人驾驶客户。",
+      "competitors": {
+        "domestic": [
+          "福光股份",
+          "蓝特光学",
+          "永新光学"
+        ],
+        "overseas": [
+          "蔡司",
+          "尼康",
+          "Edmund Optics"
+        ]
+      },
+      "businessSnapshot": "2025年营收6.91亿元，同比增长37.42%。2026年上半年营收4.27亿元，同比增长33.97%，主要受半导体和AR/VR检测增长带动；归母净利润亏损0.13亿元，同比下降140.96%。",
+      "upstreamDependencies": "依赖光学材料、精密加工、镀膜、装调和检测能力；高复杂度产品的良率、交付和研发费用影响盈利。",
+      "aiRelationType": "精密光学部件/系统",
+      "relationDescription": "精密光学是半导体检测和加工装备的重要上游，公司具备器件到系统能力。其收入同时来自多类非半导体应用，因此不能把整体增长全部归因于半导体自主可控。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "不适用：半导体方向未设置AI收入口径",
+      "customers": "半导体装备及其他科技设备客户；具体半导体客户和订单未完整披露",
+      "focus": "①半导体领域收入和产品结构；②高精度镜头与系统验证；③收入增长向利润转化。",
+      "risks": "2026年上半年增收不增利并转亏；整体收入含多类非半导体业务，高研发投入和项目节奏可能造成波动。",
+      "dataAsOf": "2026-06-30",
+      "unverified": "半导体独立订单、客户和盈利未完整披露；总营收和地区数据为混合口径。",
+      "sources": [
+        {
+          "title": "2025年年度报告",
+          "publisher": "南京茂莱光学科技股份有限公司",
+          "date": "2026-04-11",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225096022.PDF",
+          "quote": "公司作为精密光学综合解决方案提供商，专注于精密光学器件、光学镜头和光学系统的研发、设计、制造及销售。"
+        },
+        {
+          "title": "2026年半年度报告",
+          "publisher": "南京茂莱光学科技股份有限公司",
+          "date": "2026-08-29",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525944.PDF",
+          "quote": "1. 报告期内，公司营业收入同比增加 33.97%，主要得益于半导体领域、AR/VR 检测领域收入的增长。"
+        }
+      ]
+    }
+  ],
+  "industryReferences": [],
+  "excluded": []
+}

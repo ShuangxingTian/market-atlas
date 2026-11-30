@@ -1,0 +1,379 @@
+{
+  "scope": "与华为昇腾、鲲鹏算力产品或智算基础设施直接相关的A股补充公司",
+  "asOf": "2026-11-17",
+  "aShareCompanies": [
+    {
+      "name": "烽火通信",
+      "code": "600498.SH",
+      "layerId": "computing",
+      "segmentId": "compute-server",
+      "relatedSegments": ["compute-network", "compute-idc"],
+      "productTags": ["长江计算", "昇腾AI服务器", "G220K V2", "G440K V2", "G210K V2"],
+      "subfield": "昇腾AI服务器与整机",
+      "companyProfile": "烽火通信主营光通信、数据网络与通信系统设备，旗下长江计算提供国产通用及智能计算产品。长江计算覆盖训练、推理和边缘服务器，已进入运营商、金融、政务、能源等算力基础设施场景。",
+      "coreProducts": "长江计算G220K V2、G440K V2面向中心侧及大模型推理，G210K V2面向边缘推理，G940K V2用于超节点；配套通用服务器、液冷整机柜和集群交付能力。",
+      "ecosystemTags": ["国产算力链", "华为昇腾", "华为鲲鹏"],
+      "customerRegion": "未披露",
+      "customerRegionBasis": "长江计算昇腾产品未单独披露区域收入，不能以烽火通信整体海外通信业务代替昇腾服务器客户区域。",
+      "chainPosition": "直接上游为昇腾、鲲鹏处理器及服务器零部件；直接下游为运营商、金融、政企和互联网客户；终端用于智算中心、企业推理和边缘计算。",
+      "customerTypes": "运营商、金融、政府、能源、交通及互联网客户；公开中标项目不等同全部昇腾产品客户名单。",
+      "competitors": {
+        "domestic": ["神州数码", "拓维信息", "软通动力", "浪潮信息"],
+        "overseas": ["戴尔科技", "慧与", "超微电脑"]
+      },
+      "businessSnapshot": "长江计算营收并入烽火通信“通信系统设备”口径，未单列昇腾收入。2025年联通数科智算服务器集采中，G940K V2与G440K V2中标约1.06亿元，属于中标金额而非已确认收入。",
+      "upstreamDependencies": "整机依托昇腾NPU、鲲鹏CPU、高速互联、存储及服务器零部件，具体昇腾采购规模与供应占比未披露。",
+      "aiRelationType": "自研产品/集成",
+      "relationDescription": "旗下长江计算为昇腾整机伙伴，已形成训练、推理、边缘和超节点产品组合，并有运营商智算项目落地。其产品同时覆盖鲲鹏通用计算，服务器中标及子公司收入不能全部归为昇腾。",
+      "commercializationStage": "规模交付",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "2025年联通数科智算服务器集采中标约1.06亿元，份额占项目总预算40%；昇腾单项收入、利润和全年订单未单独披露。",
+      "customers": "联通数科及通信、金融、政府、能源、交通等行业客户；具体昇腾项目销售额未完整披露。",
+      "focus": "①长江计算超节点及大模型推理服务器在运营商、金融集采中的持续中标与验收；②计算业务收入、利润与昇腾产品贡献能否进一步拆分。",
+      "risks": "①集采中标不等于当期收入，交付验收节奏会影响业绩确认；②通信系统设备口径较大，难以单独评估昇腾整机盈利能力。",
+      "dataAsOf": "2026-07-17",
+      "sources": [
+        {
+          "title": "长江计算产品页",
+          "publisher": "昇腾社区",
+          "date": "2026-11-17",
+          "url": "https://www.hiascend.com/poweredbyascend/hardware/cjCalculation",
+          "quote": "G210K V2 智能边缘服务器最大支持4张Atlas 300I推理卡，满足多场景推理需求。"
+        },
+        {
+          "title": "烽火通信科技股份有限公司2025年年度报告",
+          "publisher": "烽火通信科技股份有限公司",
+          "date": "2026-04-25",
+          "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12181554.PDF",
+          "quote": "公司聚焦“连接+计算”战略，加速根技术掌控度。"
+        },
+        {
+          "title": "长江计算营收并表口径说明",
+          "publisher": "烽火通信科技股份有限公司",
+          "date": "2026-07-17",
+          "url": "https://ir.p5w.net/question/00013A13D85CB7E84402865D89035A85CE90.shtml",
+          "quote": "长江计算的营收并入公司财务报表，在定期报告中的“通信系统设备”口径。"
+        }
+      ],
+      "unverified": "昇腾产品独立收入、毛利率、采购量和客户结构未披露；各类服务器集采不能全部视作昇腾订单。"
+    },
+    {
+      "name": "九联科技",
+      "code": "688609.SH",
+      "layerId": "computing",
+      "segmentId": "compute-server",
+      "relatedSegments": ["compute-network", "physical-scenario"],
+      "productTags": ["昇腾边缘计算", "OpenHarmony", "CANN", "MindSpore", "AI边缘终端"],
+      "subfield": "昇腾边缘算力终端",
+      "companyProfile": "九联科技主营智能终端、通信模块及行业应用方案，基本盘面向电信运营商，同时培育鸿蒙、AI端侧和边缘计算产品。其昇腾相关定位是边缘算力终端，而非数据中心训练服务器。",
+      "coreProducts": "AI边缘计算设备以OpenHarmony为数字底座，采用昇腾方案，支持20 TOPS INT8算力、CANN、MindSpore及MindX，并支持40路1080P视频分析和端边云部署。",
+      "ecosystemTags": ["国产算力链", "华为昇腾", "开源鸿蒙"],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年公司中国大陆收入22.06亿元、其他国家和地区1.27亿元；该口径为公司整体，昇腾边缘设备区域收入未单列。",
+      "chainPosition": "直接上游为昇腾处理器、存储及电子元器件；直接下游为运营商和政企行业客户；终端部署于制造、交通、电力、水利和园区边缘场景。",
+      "customerTypes": "电信运营商及智能制造、交通、水利、电力、园区等行业客户；昇腾边缘设备具体客户和订单未单独披露。",
+      "competitors": {
+        "domestic": ["深圳华强", "智明达", "映翰通"],
+        "overseas": ["研华", "凌华科技"]
+      },
+      "businessSnapshot": "2026年上半年营业收入14.42亿元，同比增长30.92%，归母净利润3511.02万元，实现扭亏。增长来自智能终端、通信模块和新板块共同贡献，不能归因于昇腾设备。",
+      "upstreamDependencies": "边缘设备依赖昇腾AI处理器、CANN与MindSpore工具链、OpenHarmony及电子元器件，具体采购金额和供应占比未披露。",
+      "aiRelationType": "自研产品/集成",
+      "relationDescription": "公司将昇腾算力、CANN和MindSpore集成到OpenHarmony边缘设备，形成明确的端侧AI硬件产品。该业务属于智能终端与鸿蒙新板块的一部分，不以伙伴身份或单次适配作为收录依据。",
+      "commercializationStage": "产品落地",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露昇腾边缘计算设备收入、订单或出货；2026年上半年整体营收及AI端侧新板块表述不能替代昇腾单项口径。",
+      "customers": "电信运营商及制造、交通、水利、电力、园区等行业客户；昇腾设备具体客户未完整披露。",
+      "focus": "①昇腾边缘设备在运营商和垂直行业的实际出货、复购与收入拆分；②鸿蒙和AI端侧新板块放量后能否持续改善产品结构与盈利。",
+      "risks": "①传统智能终端仍占主要收入，昇腾产品贡献可能较小；②2025年公司亏损，2026年上半年经营现金流同比下降，新业务投入与回款仍需观察。",
+      "dataAsOf": "2026-08-12",
+      "sources": [
+        {
+          "title": "广东九联科技股份有限公司2025年年度报告",
+          "publisher": "广东九联科技股份有限公司",
+          "date": "2026-04-24",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688609&id=12163883",
+          "quote": "采用低功耗高性能国产昇腾方案，支持20TOPSINT8算力，支持统一异构计算架构CANN。"
+        },
+        {
+          "title": "广东九联科技股份有限公司2026年半年度报告",
+          "publisher": "广东九联科技股份有限公司",
+          "date": "2026-08-12",
+          "url": "https://stockmc.xueqiu.com/202608/688609_20260812_CZ67.pdf",
+          "quote": "支持新一代全场景AI框架昇思MindSpore，支持端、边、云全场景灵活部署。"
+        }
+      ],
+      "unverified": "昇腾边缘设备收入、订单、客户、出货量和毛利率均未单独披露，公司整体扭亏不能视为昇腾业务盈利。"
+    },
+    {
+      "name": "深圳华强",
+      "code": "000062.SZ",
+      "layerId": "computing",
+      "segmentId": "compute-server",
+      "relatedSegments": ["compute-network", "physical-scenario"],
+      "productTags": ["昇腾部件分销", "边缘AI模组", "边缘AI推理计算盒", "AI一体机", "算力综合服务"],
+      "subfield": "昇腾部件分销与边缘算力",
+      "companyProfile": "深圳华强以电子元器件授权分销为基本盘，并向算力部件、参考设计和AI算力综合服务延伸。公司是华为计算部件总经销商，已开发昇腾边缘模组和推理计算盒，但相关业务仍处推广初期。",
+      "coreProducts": "提供昇腾、鲲鹏计算部件分销与技术支持，开发昇腾边缘AI模组、边缘AI推理计算盒、AI盒子及一体机，并联动硬件和算法伙伴开展多场景适配。",
+      "ecosystemTags": ["国产算力链", "华为昇腾", "华为鲲鹏"],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "公司已披露全国核心产业城市销售和技术服务网点，但昇腾业务区域收入未单独披露，此处仅描述当前服务布局。",
+      "chainPosition": "直接上游为华为昇腾、鲲鹏及其他电子元器件厂商；直接下游为AI整机、安防、工业和机器人厂商；终端用于边缘推理与本地部署。",
+      "customerTypes": "AI整机、智慧安防、智慧工业、自主移动机器人等领域客户；具体昇腾客户、订单和销售额未完整披露。",
+      "competitors": {
+        "domestic": ["神州数码", "中电港", "九联科技"],
+        "overseas": ["艾睿电子", "安富利"]
+      },
+      "businessSnapshot": "公司主业仍为电子元器件分销。2026年上半年AI算力综合服务收入占公司总收入不足0.4%，该口径还宽于昇腾单项业务，说明当前业绩贡献很小。",
+      "upstreamDependencies": "作为华为计算部件总经销商，业务依赖昇腾、鲲鹏部件供给和生态伙伴方案；公司同时拓展其他AI芯片代理，供应占比未披露。",
+      "aiRelationType": "分销/自研产品/服务",
+      "relationDescription": "公司直接分销昇腾、鲲鹏计算部件，并已形成基于昇腾的边缘模组和推理计算盒，关联对象明确。收录理由是部件与边缘硬件，而非泛华为概念；现阶段不得按核心算力收入公司理解。",
+      "commercializationStage": "推广初期",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "2026年4月公司披露昇腾业务收入占比不足0.1%；2026年上半年口径更宽的AI算力综合服务收入占比不足0.4%。",
+      "customers": "AI整机、智慧安防、智慧工业和自主移动机器人等领域客户；具体客户与销售额未单独披露。",
+      "focus": "①昇腾部件分销和边缘硬件由推广初期转向可复制订单的速度；②新设智算主体能否提升技术服务收入，而非仅增加概念曝光。",
+      "risks": "①昇腾及AI算力综合服务当前收入占比极低，业绩弹性尚未验证；②分销业务毛利较薄，产品推广、供给与下游需求均有不确定性。",
+      "dataAsOf": "2026-10-13",
+      "sources": [
+        {
+          "title": "昇腾业务及收入占比说明",
+          "publisher": "深圳华强实业股份有限公司",
+          "date": "2026-05-08",
+          "url": "https://finance.eastmoney.com/a/202605083731633018.html",
+          "quote": "完成了昇腾边缘AI模组、昇腾边缘AI推理计算盒等多款基于昇腾解决方案的产品开发。"
+        },
+        {
+          "title": "深圳华强2026年半年度报告摘要",
+          "publisher": "深圳华强实业股份有限公司",
+          "date": "2026-08-28",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000062&id=12558784",
+          "quote": "2026年上半年，前述业务实现的收入占公司收入总额的比例不到0.4%。"
+        },
+        {
+          "title": "AI算力综合服务业务说明",
+          "publisher": "深圳华强实业股份有限公司",
+          "date": "2026-10-13",
+          "url": "http://yuanchuang.10jqka.com.cn/20261013/c680626935.shtml",
+          "quote": "作为华为计算部件（含昇腾、鲲鹏）总经销商，基于鲲鹏和昇腾方案，推进AI盒子、AI一体机等产品的研发和多场景适配测试。"
+        }
+      ],
+      "unverified": "昇腾部件与自研边缘产品各自收入、订单、客户和毛利未拆分；不采用市场传闻中的供货份额或收入预测。"
+    },
+    {
+      "name": "卡莱特",
+      "code": "301391.SZ",
+      "layerId": "infrastructure",
+      "segmentId": "infra-scheduling",
+      "relatedSegments": ["compute-server", "infra-mlops"],
+      "productTags": ["LuoSS算衡调度", "昇腾384超节点", "算子优化", "跨卡跨节点调度", "LS910"],
+      "subfield": "昇腾算力调度与算子优化",
+      "companyProfile": "卡莱特基本盘为LED显示控制和视频处理设备，并通过子公司络书智算切入AI算力调度、算子优化与推理服务器。其昇腾关联集中在超节点调度和部署，而非传统显控产品的泛AI化。",
+      "coreProducts": "络书智算LuoSS算衡平台提供跨卡、跨节点算力调度、模型开发训练和部署推理；LS910服务器搭载昇腾Atlas 300I A2，并开展超节点大模型部署和调度优化。",
+      "ecosystemTags": ["国产算力链", "华为昇腾"],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "已披露昇腾项目为联合中国电信交付的国内科研教育项目；其他区域收入属于显控主业，不用于判断昇腾业务区域。",
+      "chainPosition": "直接上游为昇腾超节点、Atlas加速卡及服务器；直接下游为运营商、科研教育和企业智算客户；终端用于集群调度、模型训练与推理。",
+      "customerTypes": "运营商、科研教育及企业智算客户；已披露中国电信相关学院项目，其他客户及订单金额未完整披露。",
+      "competitors": {
+        "domestic": ["青云科技", "润和软件", "无问芯穹"],
+        "overseas": ["英伟达", "VMware", "红帽"]
+      },
+      "businessSnapshot": "2026年上半年卡莱特营业收入3.17亿元，同比增长16.16%；络书智算当期收入为0、净亏损207.79万元。2026年7月公司披露交付教育领域384超节点项目，商业化仍处早期。",
+      "upstreamDependencies": "调度平台依赖昇腾Atlas硬件、CANN和主流AI框架，并涉及高速互联、模型部署与算子优化；具体采购及软件分成模式未披露。",
+      "aiRelationType": "自研产品/集成",
+      "relationDescription": "自研调度平台已用于昇腾384超节点，并在Atlas 800 A3上完成大模型部署与调度，属于直接算力基础软件。伙伴等级不是收录理由，项目部署才是核心依据；现阶段收入贡献仍需单独观察。",
+      "commercializationStage": "项目落地",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "2026年上半年络书智算营业收入为0；2026年7月披露教育领域384超节点项目交付，项目金额及后续收入确认未披露。",
+      "customers": "中国电信相关学院智算平台项目；其他科研教育和企业客户未完整披露。",
+      "focus": "①384超节点项目交付后的验收、收入确认和同类项目复制；②络书智算由研发投入转向持续软件收入，以及调度和算子优化的实际效果。",
+      "risks": "①算力子公司2026年上半年尚无收入且亏损，商业化成熟度明显低于显控主业；②项目制交付和研发投入可能带来业绩波动，不能以伙伴等级推算订单。",
+      "dataAsOf": "2026-08-15",
+      "sources": [
+        {
+          "title": "卡莱特云科技股份有限公司2026年半年度报告",
+          "publisher": "卡莱特云科技股份有限公司",
+          "date": "2026-08-15",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301391&id=12496609",
+          "quote": "深圳络书智算营业收入0.00元，营业利润-1,958,422.33元，净利润-2,077,923.78元。"
+        },
+        {
+          "title": "卡莱特新闻资讯",
+          "publisher": "卡莱特云科技股份有限公司",
+          "date": "2026-07-23",
+          "url": "https://colorlightinside.com/news/company?language=cn",
+          "quote": "教育领域首个384超节点！卡莱特交付中国电信某学院智算平台项目。"
+        },
+        {
+          "title": "卡莱特完成DeepSeek V4在昇腾平台验证",
+          "publisher": "新浪财经",
+          "date": "2026-04-27",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-04-27/doc-inhvxxxa9065201.shtml",
+          "quote": "卡莱特自主研发的算力调度平台能够实现跨卡、跨节点的系统级算力调度与任务管理。"
+        }
+      ],
+      "unverified": "2026年半年报摘要未完整呈现子公司附注，子公司零收入口径取自半年报全文；项目合同金额、验收和后续收入仍待核验。"
+    },
+    {
+      "name": "润和软件",
+      "code": "300339.SZ",
+      "layerId": "infrastructure",
+      "segmentId": "infra-mlops",
+      "relatedSegments": ["infra-scheduling", "compute-server", "model-maas"],
+      "productTags": ["IntelliCore", "AIRUNS", "昇腾一体机", "模型部署", "算力调度"],
+      "subfield": "昇腾一体机与AI平台",
+      "companyProfile": "润和软件提供金融科技、智能物联及行业数字化软件服务，并布局AI中枢平台和企业级算力一体机。其昇腾业务以IntelliCore、AIRUNS和模型部署工具链为核心，不等同于开源鸿蒙等其他华为合作。",
+      "coreProducts": "IntelliCore一体机采用昇腾Atlas硬件与昇思框架，集成AIOS和AIRUNS；AIRUNS覆盖数据、训练、算力调度、部署及运维，AgentRUNS和AutoRUNS承接智能体开发执行。",
+      "ecosystemTags": ["国产算力链", "华为昇腾", "开源欧拉"],
+      "customerRegion": "未披露",
+      "customerRegionBasis": "昇腾一体机和AIRUNS未单独披露区域收入，不能用公司整体或开源鸿蒙业务区域代替。",
+      "chainPosition": "直接上游为昇腾Atlas硬件、CANN和昇思框架；直接下游为金融、政务、能源、工业和医疗客户；终端用于企业私有算力、模型训练推理和智能体部署。",
+      "customerTypes": "金融、政务、能源、工业、医疗等企业客户；公司披露部分客户落地，但具体名单和单项销售额未完整披露。",
+      "competitors": {
+        "domestic": ["云从科技", "青云科技", "卡莱特"],
+        "overseas": ["红帽", "VMware", "英伟达"]
+      },
+      "businessSnapshot": "公司AI中枢由一体机与AIRUNS、AgentRUNS、AutoRUNS构成。昇腾一体机已在部分客户落地，但相关收入、订单和利润未单独披露，不能与公司软件服务收入混用。",
+      "upstreamDependencies": "IntelliCore依托昇腾Atlas硬件、昇思框架和开源欧拉操作系统，结合自研模型工艺平台及优化引擎；具体硬件采购占比未披露。",
+      "aiRelationType": "自研产品/合作/集成",
+      "relationDescription": "公司与昇腾共同形成IntelliCore算力一体机，AIRUNS通过昇腾原生开发认证并覆盖模型全生命周期和算力调度。其关联落在直接算力平台与一体机，而非仅对行业应用做兼容认证。",
+      "commercializationStage": "客户落地",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露昇腾一体机和AIRUNS的独立收入或订单；2024年发布初期尚未产生销售收入，后续披露已有个别客户落地，但不能据此推算规模。",
+      "customers": "金融、政务、能源、工业和医疗等行业客户；已披露部分客户落地，具体名称未完整披露。",
+      "focus": "①IntelliCore和AIRUNS从部分客户试用向可复制订单转化；②软件平台收入占比、项目毛利率及与开源欧拉、智能体产品的协同。",
+      "risks": "①早期产品落地不等于规模收入，硬件占比可能影响项目毛利；②公司华为合作覆盖多条生态线，需避免将鸿蒙、欧拉收入误归为昇腾。",
+      "dataAsOf": "2026-04-28",
+      "sources": [
+        {
+          "title": "润和软件携手昇腾AI发布算力一体机",
+          "publisher": "昇腾社区",
+          "date": "2024-05-08",
+          "url": "https://www.hiascend.com/activities/dynamic-news/434",
+          "quote": "AI解决方案一体机IntelliCore深度自主创新，采用昇腾AI处理器，集成昇思开源AI算法框架。"
+        },
+        {
+          "title": "江苏润和软件股份有限公司投资者关系活动记录表",
+          "publisher": "江苏润和软件股份有限公司",
+          "date": "2025-11-07",
+          "url": "http://static.cninfo.com.cn/finalpage/2025-11-07/1224792841.PDF",
+          "quote": "智能中枢AIRUNS，通过构建“算力-数据-算法-训练-部署-运维”全栈技术闭环，在国产化的技术路线上，通过昇腾原生开发认证。"
+        },
+        {
+          "title": "昇腾生态公司产品进展汇总",
+          "publisher": "新浪财经",
+          "date": "2026-04-28",
+          "url": "https://www.xincai.com/article/nhvyzks7395902",
+          "quote": "润和软件（300339）表示，公司推出的昇腾一体机产品目前已在部分客户落地使用。"
+        }
+      ],
+      "unverified": "昇腾一体机及AIRUNS独立收入、客户名单、订单、出货量和毛利率未披露，客户落地规模仍需后续定期报告验证。"
+    },
+    {
+      "name": "华胜天成",
+      "code": "600410.SH",
+      "layerId": "computing",
+      "segmentId": "compute-idc",
+      "relatedSegments": ["infra-scheduling", "compute-server", "app-commerce"],
+      "productTags": ["AICC", "昇腾智算中心", "算力建设运营", "智算平台", "大模型交付"],
+      "subfield": "昇腾智算中心建设运营",
+      "companyProfile": "华胜天成提供云计算、行业数字化和智能算力基础设施服务，能力覆盖智算中心规划、建设、运维和运营。其昇腾定位是AICC建设运营与算力平台交付，不是昇腾芯片或服务器制造商。",
+      "coreProducts": "提供AICC全生命周期方案、算力硬件平台、智算平台和一站式AI交付服务；天津人工智能计算中心依托昇腾系统建设，应用软件已进入华为AICC应用市场。",
+      "ecosystemTags": ["国产算力链", "华为昇腾", "华为鲲鹏", "多路线算力"],
+      "customerRegion": "国内外均有",
+      "customerRegionBasis": "公司及参控股公司业务覆盖国内与海外，但昇腾项目以国内为主；海外数据中心和IT服务收入不能归为昇腾业务。",
+      "chainPosition": "直接上游为昇腾、鲲鹏及其他算力设备、数据中心基础设施；直接下游为政府、运营商、金融和企业；终端用于公共智算、私有算力及大模型应用。",
+      "customerTypes": "地方政府、运营商、金融、能源及企业客户；2026年上半年披露多个算力项目，昇腾专项客户和收入未单列。",
+      "competitors": {
+        "domestic": ["神州数码", "东华软件", "太极股份"],
+        "overseas": ["埃森哲", "IBM", "慧与"]
+      },
+      "businessSnapshot": "公司已形成智算中心全生命周期服务能力，并在天津、安徽、山东形成项目实践。2026年上半年签订多项算力建设及调度项目，但公开口径未将昇腾项目收入与其他国产算力、海外业务拆分。",
+      "upstreamDependencies": "智算中心依赖昇腾、鲲鹏及其他GPU路线、服务器、网络、液冷和数据中心设施；华胜天成主要承担集成、平台与运营，具体设备采购占比未披露。",
+      "aiRelationType": "集成/服务/运营",
+      "relationDescription": "天津人工智能计算中心明确依托华为昇腾系统，由华胜天成参与建设运营；公司持续围绕昇腾、鲲鹏和AICC交付算力平台。收录依据是直接智算基础设施项目，而非泛华为合作或行业软件适配。",
+      "commercializationStage": "项目运营",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未单独披露昇腾项目收入。2026年上半年披露多项AI算力合同与项目，但包含不同技术路线，不能全部计为昇腾收入。",
+      "customers": "政府、运营商、金融、能源和企业客户；天津人工智能计算中心为已落地昇腾项目，其他项目技术路线需逐项区分。",
+      "focus": "①AICC项目从建设收入向持续运维、运营和算力服务收入转化；②昇腾项目与其他GPU路线项目的收入、毛利和回款能否进一步拆分。",
+      "risks": "①智算中心项目具有建设验收周期和资本开支波动，回款及运营利用率影响收益；②公司生态路线较多，不能以全部算力合同或海外业务推算昇腾贡献。",
+      "dataAsOf": "2026-08-27",
+      "sources": [
+        {
+          "title": "华胜天成2026年半年度报告",
+          "publisher": "北京华胜天成科技股份有限公司",
+          "date": "2026-08-27",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600410&id=12544998",
+          "quote": "在算力平台与大模型领域，公司与华为深度联动，聚焦昇腾、鲲鹏算力平台及大模型应用。"
+        },
+        {
+          "title": "天津人工智能计算中心项目一期正式上线运营",
+          "publisher": "北京华胜天成科技股份有限公司",
+          "date": "2023-03-23",
+          "url": "https://www.teamsun.com.cn/newsdetail.htm?id=2303230001",
+          "quote": "项目依托华为昇腾人工智能计算系统，由华胜天成与中建八局联合完成建设。"
+        },
+        {
+          "title": "华胜天成中标天津河北区人工智能计算中心项目",
+          "publisher": "北京华胜天成科技股份有限公司",
+          "date": "2022-09-23",
+          "url": "https://www.teamsun.com.cn/newsdetail.htm?id=2209230001",
+          "quote": "该人工智能计算中心全面建成后可提供300P人工智能算力系统。"
+        }
+      ],
+      "unverified": "昇腾专项合同、建设及运营收入、毛利、算力利用率未单独披露；不得把公司全部AI算力项目归为昇腾。"
+    },
+    {
+      "name": "有研粉材",
+      "code": "688456.SH",
+      "layerId": "chips",
+      "segmentId": "chip-materials",
+      "relatedSegments": ["compute-cooling", "chip-packaging"],
+      "productTags": ["昇腾910", "新型散热铜粉", "芯片散热材料", "铜基粉体", "联合研发"],
+      "subfield": "昇腾芯片散热材料",
+      "companyProfile": "有研粉材主营铜基、锡基等金属粉体材料及电子浆料，服务电子封装、散热和增材制造等领域。公司与华为联合研发的新型散热铜粉已用于昇腾910，是直接对应芯片散热的材料供应。",
+      "coreProducts": "新型散热铜粉用于昇腾系列910芯片散热方案，公司披露为独家供应产品；其他产品包括微电子锡基焊粉、电子浆料和增材制造金属粉体。",
+      "ecosystemTags": ["国产算力链", "华为昇腾"],
+      "customerRegion": "未披露",
+      "customerRegionBasis": "公司披露产品用于华为昇腾910，但未披露对应销售金额、出货区域或其他终端客户，故不作区域推算。",
+      "chainPosition": "直接上游为铜等金属原料与粉体制备设备；直接下游为芯片散热及封装相关客户；终端用于昇腾910芯片散热，而非服务器整机制造。",
+      "customerTypes": "芯片、封装、散热器和电子制造客户；昇腾相关直接交易主体、销售规模及其他客户未完整披露。",
+      "competitors": {
+        "domestic": ["博迁新材", "悦安新材", "唯特偶"],
+        "overseas": ["三井金属", "福田金属"]
+      },
+      "businessSnapshot": "公司基本盘为金属粉体材料，昇腾相关产品属于其中明确的芯片散热应用。公司已确认稳定使用和独家供应，但未披露该产品的收入、出货和利润贡献。",
+      "upstreamDependencies": "铜粉生产依赖铜等金属原料、粉体制备与表面处理工艺；下游需配合芯片封装和散热方案验证，具体原料供应商及成本占比未披露。",
+      "aiRelationType": "材料供应/联合研发",
+      "relationDescription": "新型散热铜粉由公司与华为共同研发，已稳定用于昇腾系列910芯片且为公司独家供应产品，属于直接且明确的昇腾材料关联。该关联不涉及金刚石散热路线或其他未经证实的技术判断。",
+      "commercializationStage": "稳定供货",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露昇腾散热铜粉收入、订单、出货量和毛利率；独家供应不等于高业绩占比，不采用市场测算。",
+      "customers": "华为昇腾相关供应链及电子封装、散热客户；具体直接交易主体和其他客户名单未完整披露。",
+      "focus": "①昇腾芯片出货变化向散热铜粉实际订单和收入的传导；②独家供应的持续性，以及该材料向其他GPU、NPU和散热器客户复制的进展。",
+      "risks": "①单一产品和客户应用的收入规模未披露，独家供应不等于高利润或不可替代；②芯片技术路线、散热方案及客户需求变化可能影响材料用量。",
+      "dataAsOf": "2026-07-01",
+      "sources": [
+        {
+          "title": "新型散热铜粉独家供应并稳定用于昇腾系列910芯片",
+          "publisher": "财联社",
+          "date": "2026-07-01",
+          "url": "https://news.qq.com/rain/a/20260701A084DB00",
+          "quote": "公司的新型散热铜粉是与华为公司共同研发的，目前已稳定用于昇腾系列910芯片，并且是公司的独家供应产品。"
+        },
+        {
+          "title": "用于昇腾芯片的高性能散热铜粉为公司独供",
+          "publisher": "财联社",
+          "date": "2025-09-30",
+          "url": "https://finance.ifeng.com/c/8n4WTBJGiyu",
+          "quote": "有研粉材在互动平台表示，用于昇腾芯片的该款高性能散热铜粉为公司独供。"
+        }
+      ],
+      "unverified": "昇腾相关直接交易主体、收入、出货、利润、供货份额持续性和其他客户验证进度未披露。"
+    }
+  ],
+  "industryReferences": [],
+  "excluded": []
+}

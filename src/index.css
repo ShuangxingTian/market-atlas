@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primitive palette：玉粉红三角配色 */
+    --pink-50: #ffe4c9;
+    --pink-200: #ffdbc0;
+    --pink-500: #e8b49a;
+    --pink-900: #a7775e;
+    --green-200: #b4f1d8;
+    --green-500: #94d0b8;
+    --green-900: #5d9781;
+    --violet-200: #dedbff;
+    --violet-500: #bebbed;
+    --violet-900: #8783b2;
+    --violet-950: #6a6693;
+
+    /* Semantic tokens */
+    --canvas: #faf8f5;
+    --surface: oklch(0.995 0.003 80);
+    --surface-muted: oklch(0.945 0.012 75);
+    --ink: #1f1e1b;
+    --ink-secondary: oklch(0.46 0.018 70);
+    --ink-muted: oklch(0.58 0.015 70);
+    --line: oklch(0.89 0.014 75);
+    --line-strong: oklch(0.79 0.025 70);
+    --brand: var(--violet-950);
+    --brand-border: var(--violet-500);
+    --brand-soft: oklch(from var(--violet-200) l c h / 0.32);
+    --on-brand: var(--surface);
+    --focus-soft: oklch(from var(--violet-500) l c h / 0.28);
+    --amber-soft: oklch(from var(--pink-50) l c h / 0.72);
+    --amber-ink: #794c35;
+    --upstream: var(--pink-900);
+    --upstream-border: var(--pink-500);
+    --upstream-soft: oklch(from var(--pink-50) l c h / 0.5);
+    --midstream: #426f5d;
+    --midstream-border: var(--green-900);
+    --midstream-soft: oklch(from var(--green-200) l c h / 0.34);
+    --downstream: var(--violet-950);
+    --downstream-border: var(--violet-500);
+    --downstream-soft: oklch(from var(--violet-200) l c h / 0.34);
+
+    /* Component tokens */
+    --shadow-color: oklch(0.31 0.025 295 / 0.075);
+    --shadow-soft: 0 1px 2px var(--shadow-color);
+    --shadow-lift: 0 8px 24px var(--shadow-color);
+    --radius: 0.625rem;
+
+    /* shadcn compatibility */
+    --background: 270 20% 98%;
+    --foreground: 255 15% 24%;
+    --card: 270 20% 99%;
+    --card-foreground: 255 15% 24%;
+    --popover: 270 20% 99%;
+    --popover-foreground: 255 15% 24%;
+    --primary: 244 18% 49%;
+    --primary-foreground: 270 20% 99%;
+    --secondary: 270 18% 94%;
+    --secondary-foreground: 255 15% 24%;
+    --muted: 270 18% 94%;
+    --muted-foreground: 255 10% 43%;
+    --accent: 247 60% 95%;
+    --accent-foreground: 244 18% 40%;
+    --destructive: 5 65% 46%;
+    --destructive-foreground: 270 20% 99%;
+    --border: 270 14% 87%;
+    --input: 270 14% 87%;
+    --ring: 244 18% 49%;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--line);
+  }
+
+  html {
+    min-width: 320px;
+    background: var(--canvas);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100dvh;
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: "MiSans", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+
+  ::selection {
+    background: var(--violet-200);
+    color: var(--violet-950);
+  }
+}

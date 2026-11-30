@@ -1,0 +1,302 @@
+[
+  {
+    "name": "金海通",
+    "code": "603061",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-03-11",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-11/1225004246.PDF",
+    "textPath": "data\\research\\expansion_reports\\金海通-2025FY.txt",
+    "characters": 476709
+  },
+  {
+    "name": "金海通",
+    "code": "603061",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512759.PDF",
+    "textPath": "data\\research\\expansion_reports\\金海通-2026H1.txt",
+    "characters": 397502
+  },
+  {
+    "name": "东山精密",
+    "code": "002384",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225139318.PDF",
+    "textPath": "data\\research\\expansion_reports\\东山精密-2025FY.txt",
+    "characters": 421625
+  },
+  {
+    "name": "东山精密",
+    "code": "002384",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491182.PDF",
+    "textPath": "data\\research\\expansion_reports\\东山精密-2026H1.txt",
+    "characters": 314664
+  },
+  {
+    "name": "景旺电子",
+    "code": "603228",
+    "period": "2025FY",
+    "title": "<em>深圳市景旺电子股份有限公司</em>2025年年度报告（修订后）",
+    "date": "2026-04-23",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145528.PDF",
+    "textPath": "data\\research\\expansion_reports\\景旺电子-2025FY.txt",
+    "characters": 451983
+  },
+  {
+    "name": "景旺电子",
+    "code": "603228",
+    "period": "2026H1",
+    "title": "<em>深圳市景旺电子股份有限公司</em>2026年半年度报告",
+    "date": "2026-08-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493416.PDF",
+    "textPath": "data\\research\\expansion_reports\\景旺电子-2026H1.txt",
+    "characters": 359176
+  },
+  {
+    "name": "华工科技",
+    "code": "000988",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-03-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225031509.PDF",
+    "textPath": "data\\research\\expansion_reports\\华工科技-2025FY.txt",
+    "characters": 456884
+  },
+  {
+    "name": "华工科技",
+    "code": "000988",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513179.PDF",
+    "textPath": "data\\research\\expansion_reports\\华工科技-2026H1.txt",
+    "characters": 347149
+  },
+  {
+    "name": "光库科技",
+    "code": "300620",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-03-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026091.PDF",
+    "textPath": "data\\research\\expansion_reports\\光库科技-2025FY.txt",
+    "characters": 475938
+  },
+  {
+    "name": "光库科技",
+    "code": "300620",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF",
+    "textPath": "data\\research\\expansion_reports\\光库科技-2026H1.txt",
+    "characters": 348975
+  },
+  {
+    "name": "剑桥科技",
+    "code": "603083",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-03-31",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225053610.PDF",
+    "textPath": "data\\research\\expansion_reports\\剑桥科技-2025FY.txt",
+    "characters": 597886
+  },
+  {
+    "name": "剑桥科技",
+    "code": "603083",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225496844.PDF",
+    "textPath": "data\\research\\expansion_reports\\剑桥科技-2026H1.txt",
+    "characters": 380539
+  },
+  {
+    "name": "首都在线",
+    "code": "300846",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-03-20",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225019832.PDF",
+    "textPath": "data\\research\\expansion_reports\\首都在线-2025FY.txt",
+    "characters": 764987
+  },
+  {
+    "name": "首都在线",
+    "code": "300846",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-25",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225496152.PDF",
+    "textPath": "data\\research\\expansion_reports\\首都在线-2026H1.txt",
+    "characters": 574787
+  },
+  {
+    "name": "海天瑞声",
+    "code": "688787",
+    "period": "2025FY",
+    "title": "<em>北京海天瑞声科技股份有限公司</em>2025年年度报告",
+    "date": "2026-04-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225168273.PDF",
+    "textPath": "data\\research\\expansion_reports\\海天瑞声-2025FY.txt",
+    "characters": 547219
+  },
+  {
+    "name": "海天瑞声",
+    "code": "688787",
+    "period": "2026H1",
+    "title": "<em>海天瑞声</em>2026年半年度报告",
+    "date": "2026-08-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512561.PDF",
+    "textPath": "data\\research\\expansion_reports\\海天瑞声-2026H1.txt",
+    "characters": 448543
+  },
+  {
+    "name": "拓尔思",
+    "code": "300229",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-15",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103279.PDF",
+    "textPath": "data\\research\\expansion_reports\\拓尔思-2025FY.txt",
+    "characters": 510889
+  },
+  {
+    "name": "拓尔思",
+    "code": "300229",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225523925.PDF",
+    "textPath": "data\\research\\expansion_reports\\拓尔思-2026H1.txt",
+    "characters": 338354
+  },
+  {
+    "name": "昆仑万维",
+    "code": "300418",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225169723.PDF",
+    "textPath": "data\\research\\expansion_reports\\昆仑万维-2025FY.txt",
+    "characters": 469065
+  },
+  {
+    "name": "昆仑万维",
+    "code": "300418",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-20",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483546.PDF",
+    "textPath": "data\\research\\expansion_reports\\昆仑万维-2026H1.txt",
+    "characters": 385185
+  },
+  {
+    "name": "万兴科技",
+    "code": "300624",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225211130.PDF",
+    "textPath": "data\\research\\expansion_reports\\万兴科技-2025FY.txt",
+    "characters": 551865
+  },
+  {
+    "name": "万兴科技",
+    "code": "300624",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225490024.PDF",
+    "textPath": "data\\research\\expansion_reports\\万兴科技-2026H1.txt",
+    "characters": 436792
+  },
+  {
+    "name": "奥比中光",
+    "code": "688322",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-20",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225123796.PDF",
+    "textPath": "data\\research\\expansion_reports\\奥比中光-2025FY.txt",
+    "characters": 586075
+  },
+  {
+    "name": "奥比中光",
+    "code": "688322",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-22",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493290.PDF",
+    "textPath": "data\\research\\expansion_reports\\奥比中光-2026H1.txt",
+    "characters": 441014
+  },
+  {
+    "name": "机器人",
+    "code": "300024",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170932.PDF",
+    "textPath": "data\\research\\expansion_reports\\机器人-2025FY.txt",
+    "characters": 470715
+  },
+  {
+    "name": "机器人",
+    "code": "300024",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225490257.PDF",
+    "textPath": "data\\research\\expansion_reports\\机器人-2026H1.txt",
+    "characters": 342076
+  },
+  {
+    "name": "汇川技术",
+    "code": "300124",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208488.PDF",
+    "textPath": "data\\research\\expansion_reports\\汇川技术-2025FY.txt",
+    "characters": 691279
+  },
+  {
+    "name": "汇川技术",
+    "code": "300124",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-29",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524610.PDF",
+    "textPath": "data\\research\\expansion_reports\\汇川技术-2026H1.txt",
+    "characters": 475882
+  },
+  {
+    "name": "双环传动",
+    "code": "002472",
+    "period": "2025FY",
+    "title": "2025年年度报告",
+    "date": "2026-04-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170753.PDF",
+    "textPath": "data\\research\\expansion_reports\\双环传动-2025FY.txt",
+    "characters": 411840
+  },
+  {
+    "name": "双环传动",
+    "code": "002472",
+    "period": "2026H1",
+    "title": "2026年半年度报告",
+    "date": "2026-08-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504495.PDF",
+    "textPath": "data\\research\\expansion_reports\\双环传动-2026H1.txt",
+    "characters": 291970
+  }
+]

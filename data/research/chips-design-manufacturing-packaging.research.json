@@ -1,0 +1,757 @@
+{
+  "scope": "A股芯片设计、晶圆制造、封装测试公司及其与AI芯片、AI服务器和高性能计算的产业关联",
+  "asOf": "2026-11-16",
+  "aShareCompanies": [
+    {
+      "name": "寒武纪",
+      "code": "688256.SH",
+      "layerId": "chips",
+      "segmentId": "chip-design",
+      "relatedSegments": [],
+      "productTags": [
+        "云端智能芯片及板卡",
+        "智能整机",
+        "边缘产品线",
+        "IP授权及软件"
+      ],
+      "subfield": "云端与边缘AI芯片",
+      "companyProfile": "寒武纪专注人工智能芯片研发、设计和销售，产品覆盖云端智能芯片及板卡、智能整机、边缘产品线与IP授权软件。公司采用Fabless模式，服务云服务器、数据中心及边缘计算设备厂商，处于AI芯片设计环节。",
+      "coreProducts": "云端产品线包括智能芯片、板卡和智能整机，为云计算及数据中心提供AI算力；边缘产品线面向端侧处理，IP授权及基础系统软件支持云边端应用开发。",
+      "ecosystemTags": [
+        "国产算力链",
+        "通用算力基础设施"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露境内收入64.9713亿元、境外收入6.71万元，并明确境内收入占比近100%，故判定国内为主；地区收入不等于全部AI直接收入。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为晶圆制造、封装测试及EDA等供应商；直接下游为服务器、数据中心和边缘设备厂商；终端应用于云计算、人工智能训练推理及边缘计算。",
+      "customerTypes": "云服务器、数据中心、智能计算集群及边缘设备相关客户；具体客户名称未披露，2025年报前五名客户按序号列示。",
+      "competitors": {
+        "domestic": [
+          "海光信息",
+          "壁仞科技"
+        ],
+        "overseas": [
+          "英伟达",
+          "AMD"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入64.97亿元，同比增长453.21%；云端产品线收入64.77亿元，同比增长455.34%，边缘产品线收入339.40万元。云端产品线是主要构成，但不等同于全部AI直接收入。",
+      "upstreamDependencies": "公司采用Fabless模式，晶圆制造、封装测试等环节委托外部厂商完成；具体代工厂商及AI产品对应采购金额未披露。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "云端智能芯片及板卡是云服务器和数据中心进行人工智能处理的核心器件。2026年半年报披露产品在金融、互联网等核心行业持续规模化商用部署，已具备规模收入基础；但未单列AI收入，云端产品线收入也不能无条件视为全部AI直接收入。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①云端产品在金融、互联网等核心行业规模部署后的复购、订单持续性与应用扩展；②云端产品线高增长后的交付持续性及边缘产品线恢复情况。",
+      "risks": "①2025年前五名客户销售额占88.66%，客户需求或采购节奏变化可能放大收入波动；②Fabless模式下晶圆和封测外部供应变化可能影响产品交付。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "中科寒武纪科技股份有限公司2025年年度报告",
+          "publisher": "中科寒武纪科技股份有限公司",
+          "date": "2026-03-13",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-13/688256_20260313_GWH3.pdf",
+          "quote": "报告期内，公司实现营业收入649,719.62万元，较上年同期增加532,273.18万元，同比增长453.21%。"
+        },
+        {
+          "title": "中科寒武纪科技股份有限公司2026年半年度报告",
+          "publisher": "中科寒武纪科技股份有限公司",
+          "date": "2026-08-08",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-08/688256_20260808_TUNG.pdf",
+          "quote": "报告期内，依托于公司在人工智能芯片产品、基础系统软件平台以及集群软件工具链的技术积淀与迭代升级，公司产品在金融、互联网等核心行业实现了持续性的规模化商用部署。"
+        }
+      ],
+      "unverified": "AI专项收入、订单及客户名称未披露；云端产品线收入与AI直接收入之间缺少进一步拆分。"
+    },
+    {
+      "name": "海光信息",
+      "code": "688041.SH",
+      "layerId": "chips",
+      "segmentId": "chip-design",
+      "relatedSegments": [],
+      "productTags": [
+        "海光CPU",
+        "海光DCU",
+        "DTK软件栈",
+        "服务器处理器"
+      ],
+      "subfield": "CPU与DCU高端处理器",
+      "companyProfile": "海光信息研发、设计和销售高端处理器，产品分为海光CPU与海光DCU系列，并配套自研软件栈。公司面向服务器、工作站和数据中心客户，产品用于通用计算、科学计算及人工智能，处于高端处理器设计环节。",
+      "coreProducts": "海光CPU覆盖7000、5000、3000等系列，用于通用服务器和工作站；海光DCU基于通用图形处理器设计，配套DTK等软件栈，支持科学计算、训练推理和大模型。",
+      "ecosystemTags": [
+        "国产算力链",
+        "通用算力基础设施"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报地区口径显示境内（含港澳台）收入占绝大多数，故判定国内为主；该结构覆盖CPU和DCU整体业务，不代表国产AI收入占比。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为晶圆代工、封装测试及芯片设计配套供应商；直接下游为服务器、工作站和数据中心设备厂商；终端用于通用计算、科学计算与AI训练推理。",
+      "customerTypes": "服务器、工作站、数据中心及行业信息化客户；DCU客户覆盖政府、国有银行、运营商和互联网厂商，具体名称未披露。",
+      "competitors": {
+        "domestic": [
+          "寒武纪",
+          "龙芯中科"
+        ],
+        "overseas": [
+          "英特尔",
+          "AMD"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入143.77亿元，同比增长56.85%；高端处理器主营业务收入143.62亿元，同比增长57.23%。公司未分别拆分CPU与DCU收入，高端处理器收入不能全部计为AI收入。",
+      "upstreamDependencies": "直接上游为晶圆代工、封装测试及芯片设计配套供应商。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "海光DCU基于通用图形处理器设计，支持深度学习训练、推理和大模型场景。2026年半年报披露DCU已适配国内外主流大模型，并在多个关键行业、数百个应用场景落地，具备规模收入基础；CPU与DCU收入未拆分，AI专项贡献未披露。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①DCU适配主流大模型后在政府、金融、运营商和互联网场景的落地扩展；②CPU与DCU协同及自研软件栈对训练推理部署效率的支持。",
+      "risks": "①CPU与DCU收入未分别披露，难以单独判断AI业务增长及盈利贡献；②高端处理器持续迭代需要较大研发投入，新产品市场导入进度存在不确定性。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "海光信息技术股份有限公司2025年年度报告",
+          "publisher": "海光信息技术股份有限公司",
+          "date": "2026-04-08",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-08/688041_20260408_L1O8.pdf",
+          "quote": "根据应用领域、技术路线和产品特征的不同，公司高端处理器分为海光CPU系列产品和海光DCU系列产品。"
+        },
+        {
+          "title": "海光信息技术股份有限公司2026年半年度报告",
+          "publisher": "海光信息技术股份有限公司",
+          "date": "2026-08-14",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-14/688041_20260814_PPJC.pdf",
+          "quote": "海光DCU基于通用图形处理器设计理念，具有全精度支撑能力，能够充分挖掘应用的并行性，发挥其大规模并行计算的能力，为科学计算、人工智能计算提供算力，可以全面支持深度学习训练、推理场景，以及大模型场景等。"
+        }
+      ],
+      "unverified": "CPU与DCU各自收入、AI专项收入及具体客户名称未披露，无法量化DCU对总收入的独立贡献。"
+    },
+    {
+      "name": "景嘉微",
+      "code": "300474.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-design",
+      "relatedSegments": [],
+      "productTags": [
+        "图形处理芯片",
+        "CH37边端侧AI SoC",
+        "图形显控产品",
+        "小型专用雷达"
+      ],
+      "subfield": "图形处理与边端AI芯片",
+      "companyProfile": "景嘉微从事高可靠电子产品研发、生产和销售，业务覆盖图形显控、小型专用雷达和芯片领域。芯片产品包括图形处理芯片及CH37边端侧AI SoC，主要面向高可靠、嵌入式计算和边端智能设备客户。",
+      "coreProducts": "图形处理芯片包括JM7、JM9、JM11等系列；CH37系列集成CPU、GPU、NPU等处理单元，提供1至5TOPS INT8算力，面向具身智能、AI边缘计算和智慧感知。",
+      "ecosystemTags": [
+        "通用算力基础设施"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报主营业务及客户结构以境内高可靠电子和芯片客户为主，未见境外收入成为主要构成的披露，故判国内为主；CH37客户区域未单独拆分。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为晶圆制造、封装测试及芯片设计配套厂商；直接下游为高可靠电子设备、嵌入式计算和边端智能设备厂商；终端用于图形显控、具身智能及边缘计算。",
+      "customerTypes": "高可靠电子设备、图形显控、嵌入式计算和边端智能客户；CH37合作方已披露，产品最终销售客户及收入未单列。",
+      "competitors": {
+        "domestic": [
+          "芯动科技",
+          "中船凌久电子"
+        ],
+        "overseas": [
+          "英伟达",
+          "AMD"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入7.20亿元，同比增长54.41%；芯片领域收入1.31亿元，同比下降3.44%。芯片领域收入包含多类产品，不等同于CH37或AI直接收入。",
+      "upstreamDependencies": "直接上游为晶圆制造、封装测试及芯片设计配套厂商。",
+      "aiRelationType": "自研产品/合作",
+      "relationDescription": "CH37系列面向具身智能与边缘计算，支持TensorFlow、PyTorch等框架。2026年半年报披露诚恒微与浪潮信息等合作方围绕CH37开展应用合作；量产为公司芯片业务整体阶段，CH37独立量产阶段、销售额和AI专项收入未明确披露。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "浪潮电子信息产业股份有限公司、广州高能计算机科技有限公司、浙江量驰建筑科技有限公司、深圳芯创科技有限公司",
+      "focus": "①CH37与已披露合作方共研方案后的产品验证、订单转化及独立收入披露进展；②图形处理芯片迭代与芯片领域收入后续恢复情况。",
+      "risks": "①CH37目前披露以战略合作和应用共研为主，独立量产及收入贡献尚不明确；②2025年芯片领域收入同比下降3.44%，新品拓展未能抵消既有业务波动。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "长沙景嘉微电子股份有限公司2025年年度报告",
+          "publisher": "长沙景嘉微电子股份有限公司",
+          "date": "2026-04-24",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225166816.PDF",
+          "quote": "CH37系列基于自研架构，采用高集成度单芯片设计，集成CPU、GPU、NPU、GPGPU、ISP、DSP、VPU等处理单元，面向算力需求较高的具身智能与边缘计算等通用市场。"
+        },
+        {
+          "title": "长沙景嘉微电子股份有限公司2026年半年度报告",
+          "publisher": "长沙景嘉微电子股份有限公司",
+          "date": "2026-08-18",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484966.PDF",
+          "quote": "市场拓展方面，诚恒微与浪潮电子信息产业股份有限公司、广州高能计算机科技有限公司、浙江量驰建筑科技有限公司、深圳芯创科技有限公司等重点客户及合作伙伴正式签署战略合作协议，各方将围绕CH37系列在AI边缘计算、智慧感知、具身智能等领域展开深度合作。"
+        }
+      ],
+      "unverified": "CH37独立量产阶段、销售收入、订单及最终客户未披露；战略合作协议不能直接视为已形成AI收入。"
+    },
+    {
+      "name": "复旦微电",
+      "code": "688385.SH",
+      "layerId": "chips",
+      "segmentId": "chip-design",
+      "relatedSegments": [],
+      "productTags": [
+        "FPGA",
+        "PSoC",
+        "FPAI",
+        "安全与识别芯片",
+        "非挥发存储器"
+      ],
+      "subfield": "FPGA与可编程AI芯片",
+      "companyProfile": "复旦微电从事多类集成电路设计，产品覆盖安全与识别芯片、非挥发存储器、智能电表芯片及FPGA相关产品。FPGA产品线包括FPGA、PSoC和FPAI，服务工业控制、通信、数据中心及高可靠领域客户。",
+      "coreProducts": "FPGA产品线包括FPGA、RF-FPGA、PSoC、RFSoC和FPAI，逻辑资源覆盖50K至4000K、算力覆盖4至128TOPS；另有安全识别、存储及智能电表芯片。",
+      "ecosystemTags": [
+        "通用算力基础设施"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露中国大陆收入37.88亿元、其他地区收入1.84亿元，中国大陆为收入主要来源，故判国内为主；地区数据未按FPGA或FPAI进一步拆分。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为晶圆代工、封装测试及EDA等供应商；直接下游为工业控制、通信、智能电表和高可靠设备厂商；终端覆盖数据中心、人工智能及安全识别。",
+      "customerTypes": "工业控制、测试测量、电力能源、消费电子、通信和高可靠领域客户；具体客户名称及FPAI客户未单独披露。",
+      "competitors": {
+        "domestic": [
+          "紫光国微",
+          "安路科技"
+        ],
+        "overseas": [
+          "AMD（赛灵思）",
+          "Altera"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入39.82亿元，同比增长11.32%；FPGA及其他产品收入14.14亿元，同比增长25.19%。该产品线包含FPGA等多种产品，不作为FPAI或AI直接收入。",
+      "upstreamDependencies": "直接上游为晶圆代工、封装测试及EDA等供应商。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "FPAI属于可编程人工智能芯片，FPGA与PSoC也可用于AI及高性能计算场景。2026年半年报披露FPAI子系列新产品逐步产生收入、销售额迅速增长；量产指FPGA产品线整体，FPAI具体销售额、客户和独立商业化规模未披露。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①FPAI新产品逐步产生收入后的客户导入、销售规模及独立披露进展；②先进FinFET与2.5D封装高端FPGA的产品化和客户渗透。",
+      "risks": "①FPAI未单独披露销售额，现阶段难以判断其对FPGA产品线增长的实际贡献；②高端FPGA涉及先进工艺和封装，研发及产品化进度存在不确定性。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "上海复旦微电子集团股份有限公司2025年年度报告",
+          "publisher": "上海复旦微电子集团股份有限公司",
+          "date": "2026-03-28",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-28/688385_20260328_Z64P.pdf",
+          "quote": "公司是国内领先的FPGA类产品供应商，拥有现场可编程门阵列芯片（FPGA）、嵌入式可编程器件芯片（PSoC）、可编程人工智能芯片（FPAI）共三个子系列产品，并提供具有全流程自主知识产权的专用EDA开发工具。"
+        },
+        {
+          "title": "上海复旦微电子集团股份有限公司2026年半年度报告",
+          "publisher": "上海复旦微电子集团股份有限公司",
+          "date": "2026-08-18",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-18/688385_20260818_EBAF.pdf",
+          "quote": "报告期内，FPGA子系列产品继续维持了较好的增长态势，销售额稳健增长；PSoC子系列销售额保持平稳；FPAI子系列新产品拓展顺利，逐步产生收入，销售额迅速增长。"
+        }
+      ],
+      "unverified": "FPAI独立收入、订单、客户名称及具体量产规模未披露；FPGA及其他产品收入不能直接视为AI收入。"
+    },
+    {
+      "name": "澜起科技",
+      "code": "688008.SH",
+      "layerId": "chips",
+      "segmentId": "chip-design",
+      "relatedSegments": [],
+      "productTags": [
+        "内存接口芯片",
+        "MRCD/MDB",
+        "CKD",
+        "PCIe Retimer",
+        "CXL MXC"
+      ],
+      "subfield": "服务器内存与高速互连芯片",
+      "companyProfile": "澜起科技为云计算和人工智能基础设施提供互连类芯片及高性能运力芯片，产品覆盖内存接口、时钟和高速互连。公司主要服务服务器、内存模组及数据中心产业链客户，处于算力基础设施芯片设计环节。",
+      "coreProducts": "内存互连产品包括RCD/DB、MRCD/MDB和CKD；高速互连产品包括PCIe Retimer与CXL MXC，用于服务器内存扩展、高速数据传输及AI数据中心互连。",
+      "ecosystemTags": [
+        "海外算力链",
+        "通用算力基础设施"
+      ],
+      "customerRegion": "海外为主",
+      "customerRegionBasis": "2025年报按经营地披露境外收入39.01亿元、境内收入15.46亿元，境外为收入主要来源，故判海外为主；地区收入并非海外AI直接收入。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为晶圆代工、封装测试及芯片设计配套供应商；直接下游为内存模组、服务器和数据中心设备厂商；终端用于云计算、AI服务器及高速数据互连。",
+      "customerTypes": "服务器、内存模组、数据中心及云计算产业链客户；具体客户名称和各类互连新品的终端AI客户未披露。",
+      "competitors": {
+        "domestic": [],
+        "overseas": [
+          "瑞萨电子",
+          "Rambus"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入54.56亿元，同比增长49.94%；互连类芯片收入51.39亿元，同比增长53.43%，津逮产品线收入3.08亿元。互连类芯片收入包含多类产品，不等同于AI直接收入。",
+      "upstreamDependencies": "直接上游为晶圆代工、封装测试及芯片设计配套供应商。",
+      "aiRelationType": "自研产品",
+      "relationDescription": "内存接口、MRCD/MDB、CKD、PCIe Retimer和CXL MXC为AI服务器提供内存及高速互连。2026年上半年四款互连新品合计收入5.38亿元，已形成规模收入；该口径同时包含非AI应用，不能将互连新品或互连产品线全部收入认定为AI直接收入。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①MRCD/MDB、CKD、PCIe Retimer及CXL MXC合计收入增长后的产品渗透；②DDR5新子代及新型互连产品对收入结构和毛利率的影响。",
+      "risks": "①互连新品收入未按AI与非AI应用拆分，不能据此量化AI业务弹性；②服务器内存技术迭代较快，新产品导入及客户平台节奏可能影响增长持续性。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "澜起科技股份有限公司2025年年度报告",
+          "publisher": "澜起科技股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-31/688008_20260331_QF3T.pdf",
+          "quote": "报告期内，公司实现营业收入54.56亿元，较上年度增长49.94%，其中互连类芯片产品线实现销售收入51.39亿元，较上年度增长53.43%。"
+        },
+        {
+          "title": "澜起科技股份有限公司2026年半年度报告",
+          "publisher": "澜起科技股份有限公司",
+          "date": "2026-08-29",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-29/688008_20260829_JHDD.pdf",
+          "quote": "2026年上半年，公司互连类芯片产品线实现销售收入31.11亿元，同比增长26.4%，四款互连类新产品MRCD/MDB、PCIe Retimer、CKD及CXL MXC芯片合计收入为5.38亿元，同比大幅增长80.7%。"
+        }
+      ],
+      "unverified": "AI专项收入、客户和订单未披露；四款互连新品合计收入包含非AI应用，不作为AI直接收入。"
+    },
+    {
+      "name": "中芯国际",
+      "code": "688981.SH",
+      "layerId": "chips",
+      "segmentId": "chip-manufacturing",
+      "relatedSegments": [],
+      "productTags": [
+        "8英寸晶圆代工",
+        "12英寸晶圆代工",
+        "设计服务与IP支持",
+        "光掩模制造"
+      ],
+      "subfield": "综合晶圆代工平台",
+      "companyProfile": "中芯国际向全球客户提供8英寸和12英寸晶圆代工与技术服务，并提供设计服务、IP支持及光掩模制造。公司服务多类集成电路设计企业，处于芯片制造核心环节，产品最终进入多种电子终端。",
+      "coreProducts": "提供多种技术节点和技术平台的晶圆代工，覆盖逻辑、存储、模拟、电源管理及射频等芯片；配套设计服务、IP支持和光掩模制造，形成一站式制造服务。",
+      "ecosystemTags": [
+        "国产算力链",
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露中国区收入占比83.9%，故判国内为主；地区口径覆盖全部晶圆代工及配套服务，不代表AI芯片制造收入占比。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为半导体设备、材料、零部件和EDA供应商；直接下游为集成电路设计公司及指定封装测试厂商；终端覆盖逻辑、存储、模拟和AI配套芯片。",
+      "customerTypes": "全球及中国集成电路设计公司，覆盖多种技术节点和产品平台；具体AI客户、芯片型号和订单金额未披露。",
+      "competitors": {
+        "domestic": [
+          "华虹公司",
+          "晶合集成"
+        ],
+        "overseas": [
+          "台积电",
+          "联华电子",
+          "格芯"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入673.23亿元，同比增长16.48%；晶圆代工收入632.56亿元，同比增长15.05%。晶圆代工收入覆盖全部客户和应用，未拆分AI相关制造收入。",
+      "upstreamDependencies": "直接上游为半导体设备、材料、零部件和EDA供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "公司晶圆代工平台承接人工智能配套芯片制造需求。2026年半年报明确人工智能配套芯片需求旺盛、公司在手订单充足，晶圆代工整体已量产；但未披露AI芯片对应客户、技术平台、独立订单或收入，不能将晶圆代工总收入视为AI收入。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①人工智能配套芯片需求与在地化制造趋势对产能利用率和订单的持续影响；②新增产能验证、产品组合及定价变化对晶圆代工收入的传导。",
+      "risks": "①AI配套芯片未按客户和平台拆分，难以判断真实收入贡献及持续性；②产能扩建带来较大资本投入，供应链成本上升可能挤压制造环节利润。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "中芯国际集成电路制造有限公司2025年年度报告",
+          "publisher": "中芯国际集成电路制造有限公司",
+          "date": "2026-03-27",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-27/688981_20260327_AQDC.pdf",
+          "quote": "全年实现销售收入人民币673.23亿元，同比增长16.5%，继续巩固全球纯晶圆代工企业第二位置。"
+        },
+        {
+          "title": "中芯国际集成电路制造有限公司2026年半年度报告",
+          "publisher": "中芯国际集成电路制造有限公司",
+          "date": "2026-08-28",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-28/688981_20260828_0BEF.pdf",
+          "quote": "报告期内，人工智能配套芯片需求旺盛，海外订单回流，在地化制造继续加强，公司在手订单充足。"
+        }
+      ],
+      "unverified": "AI专项客户、芯片型号、订单和收入未披露；人工智能配套芯片需求与公司在手订单之间缺少量化拆分。"
+    },
+    {
+      "name": "华虹公司",
+      "code": "688347.SH",
+      "layerId": "chips",
+      "segmentId": "chip-manufacturing",
+      "relatedSegments": [],
+      "productTags": [
+        "嵌入式非易失性存储器",
+        "独立式非易失性存储器",
+        "模拟与电源管理",
+        "功率器件",
+        "逻辑与射频"
+      ],
+      "subfield": "特色工艺晶圆代工",
+      "companyProfile": "华虹公司提供特色工艺晶圆代工及配套服务，平台覆盖非易失性存储器、模拟与电源管理、逻辑与射频和功率器件。公司服务各类芯片设计企业，处于特色工艺制造环节，终端覆盖多类电子设备。",
+      "coreProducts": "以特色IC和功率器件为方向，提供嵌入式及独立式非易失性存储器、模拟与电源管理、逻辑与射频、功率器件等可定制晶圆代工平台。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露中国大陆及香港收入140.91亿元，占相关地区收入82.19%，故判国内为主；该口径未区分AI配套芯片和其他产品。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为半导体设备、材料及零部件供应商；直接下游为特色芯片设计公司及封装测试厂商；终端为存储、电源管理、功率器件和AI服务器配套芯片。",
+      "customerTypes": "非易失性存储器、模拟与电源管理、逻辑射频及功率器件设计公司；AI相关客户名称和订单未单独披露。",
+      "competitors": {
+        "domestic": [
+          "中芯国际",
+          "晶合集成"
+        ],
+        "overseas": [
+          "联华电子",
+          "格芯",
+          "世界先进"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入172.91亿元，同比增长20.18%；晶圆代工收入166.13亿元，同比增长17.75%。收入来自多类特色工艺平台，未拆分AI基础设施配套需求贡献。",
+      "upstreamDependencies": "直接上游为半导体设备、材料及零部件供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "2026年半年报指出，AI基础设施需求逐步向电源管理、微控制器、功率器件等配套器件传导，带动相关成熟制程和特色工艺需求。公司晶圆代工业务整体已量产，但披露属于行业需求与公司平台关联，未给出AI专项客户、订单、收入或独立量产阶段。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①AI算力周边需求向电源管理、存储和功率器件平台传导的持续性；②12英寸产线产能爬坡、产品结构与晶圆价格变化对经营的影响。",
+      "risks": "①AI配套需求仅为行业及平台层面披露，无法据此量化公司AI收入；②新建厂房产能爬坡带来折旧和运营成本压力，可能影响短期盈利。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "华虹半导体有限公司2025年年度报告",
+          "publisher": "华虹半导体有限公司",
+          "date": "2026-03-27",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-27/688347_20260327_AFKI.pdf",
+          "quote": "随着AI、新能源汽车、工业智造、通讯、物联网、新能源等新兴产业的蓬勃发展，芯片作为智能硬件的核心部件，其应用几乎无处不在，在新产业的诞生和发展过程中承担了重要角色。"
+        },
+        {
+          "title": "华虹半导体有限公司2026年半年度报告",
+          "publisher": "华虹半导体有限公司",
+          "date": "2026-08-27",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-27/688347_20260827_2IO0.pdf",
+          "quote": "算力周边配套需求的溢出效应，带动了电源管理、嵌入式非易失性存储器、独立式非易失性存储器等成熟制程与特色工艺芯片的景气度全面回暖，晶圆代工行业产能利用率全面攀升，晶圆价格触底回升。"
+        }
+      ],
+      "unverified": "AI专项客户、产品平台、订单和收入未披露；行业景气表述不能直接视为公司AI业务规模。"
+    },
+    {
+      "name": "晶合集成",
+      "code": "688249.SH",
+      "layerId": "chips",
+      "segmentId": "chip-manufacturing",
+      "relatedSegments": [],
+      "productTags": [
+        "12英寸晶圆代工",
+        "90nm BCD",
+        "PMIC",
+        "DDIC",
+        "CIS"
+      ],
+      "subfield": "成熟制程晶圆代工",
+      "companyProfile": "晶合集成从事12英寸晶圆代工，已形成DDIC、CIS、PMIC、Logic和MCU等工艺平台。公司主要服务集成电路设计企业，处于成熟制程制造环节，产品用于消费电子、汽车电子、工业控制及人工智能等领域。",
+      "coreProducts": "提供150nm至40nm制程平台晶圆代工，覆盖显示驱动、图像传感器、电源管理、逻辑和微控制器；90nm BCD平台面向接口、快充及AI服务器电源管理芯片。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报地区收入结构以国内客户为主，故判国内为主；公司未披露AI服务器电源管理芯片的地区收入，不能以整体区域结构替代AI客户归属。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为半导体设备、材料及零部件供应商；直接下游为显示驱动、图像传感器、电源管理和逻辑芯片设计公司；终端包括AI服务器及汽车电子。",
+      "customerTypes": "显示驱动、CIS、PMIC、Logic和MCU等芯片设计公司；AI服务器电源管理芯片客户处于研发验证，具体名称未披露。",
+      "competitors": {
+        "domestic": [
+          "中芯国际",
+          "华虹公司"
+        ],
+        "overseas": [
+          "联华电子",
+          "世界先进"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入108.54亿元，同比增长20.19%；晶圆代工收入105.17亿元，同比增长17.63%。电源管理及AI服务器相关研发未形成单独披露的收入口径。",
+      "upstreamDependencies": "直接上游为半导体设备、材料及零部件供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "公司已开展AI服务器相关电源管理芯片研发，90nm BCD电源管理平台应用包括AI服务器。2026年半年报披露产品持续验证，研发项目处于工艺制程验证阶段，因此按研发列示；电源管理芯片整体收入占比不是AI收入占比，不能写成已量产AI产品。",
+      "commercializationStage": "研发",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①90nm BCD平台工艺制程验证、客户导入及后续批量生产进度；②AI服务器电源管理需求能否转化为明确订单和独立收入披露。",
+      "risks": "①AI服务器相关电源管理芯片仍处研发验证，商业化时间和收入贡献存在不确定性；②新产能折旧及产品价格波动可能影响制造业务盈利修复。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "合肥晶合集成电路股份有限公司2025年年度报告",
+          "publisher": "合肥晶合集成电路股份有限公司",
+          "date": "2026-03-27",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-03-27/688249_20260327_7LCK.pdf",
+          "quote": "晶合集成是一家领先的12英寸晶圆代工企业，拥有领先的工艺制造能力、产能优势。"
+        },
+        {
+          "title": "合肥晶合集成电路股份有限公司2026年半年度报告",
+          "publisher": "合肥晶合集成电路股份有限公司",
+          "date": "2026-08-25",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-25/688249_20260825_SXNZ.pdf",
+          "quote": "目前，公司已开展AI服务器相关电源管理芯片研发，产品持续验证中。"
+        }
+      ],
+      "unverified": "AI服务器电源管理芯片的客户、验证结果、订单和收入未披露；90nm BCD平台尚不能认定为AI产品量产。"
+    },
+    {
+      "name": "长电科技",
+      "code": "600584.SH",
+      "layerId": "chips",
+      "segmentId": "chip-packaging",
+      "relatedSegments": [],
+      "productTags": [
+        "XDFOI",
+        "2.5D/3D",
+        "FCBGA",
+        "CPO",
+        "SiP"
+      ],
+      "subfield": "高性能先进封装",
+      "companyProfile": "长电科技提供集成电路封装测试服务，技术覆盖传统封装、晶圆级封装及2.5D/3D、XDFOI等先进封装。公司面向全球运算电子、通信、汽车和消费电子客户，处于芯片设计之后的封装测试环节。",
+      "coreProducts": "先进封装包括XDFOI、2.5D/3D、FCBGA、CPO和SiP，可为高算力、存储、通信及AI端侧芯片提供高密度异构集成、封装和测试解决方案。",
+      "ecosystemTags": [
+        "海外算力链",
+        "通用半导体上游"
+      ],
+      "customerRegion": "海外为主",
+      "customerRegionBasis": "2025年报披露境外收入304.39亿元、境内收入82.76亿元，境外为收入主要来源，故判海外为主；境外收入并非全部海外AI封测收入。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为封装基板、引线框架、键合材料和封测设备供应商；直接下游为芯片设计、制造及系统厂商；终端用于AI、高性能计算、通信和汽车电子。",
+      "customerTypes": "全球运算电子、通信、汽车电子、消费电子及工业医疗电子客户；具体AI客户和芯片平台未披露。",
+      "competitors": {
+        "domestic": [
+          "通富微电",
+          "华天科技",
+          "甬矽电子"
+        ],
+        "overseas": [
+          "日月光投控",
+          "Amkor"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入388.71亿元，同比增长8.09%；芯片封测主营收入387.14亿元，同比增长7.97%。运算电子收入占21.3%、同比增长42.6%，该应用口径不等于AI收入。",
+      "upstreamDependencies": "直接上游为封装基板、引线框架、键合材料和封测设备供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "XDFOI等先进封装可用于高算力芯片异构集成。2026年半年报披露XDFOI已规模量产、FCBGA具备规模量产能力，整体形成封测收入；硅光引擎仅完成客户样品交付并通过验证，不与规模量产混写。AI专项收入及运算电子中的AI占比未披露。",
+      "commercializationStage": "规模收入",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①XDFOI规模量产及FCBGA规模交付能力向高算力客户订单的持续转化；②硅光引擎样品验证后的客户导入与后续产业化进度。",
+      "risks": "①运算电子口径同时包含非AI产品，难以单独评估AI封测收入及增长；②硅光引擎仍处样品验证，后续量产节奏和客户导入存在不确定性。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "江苏长电科技股份有限公司2025年年度报告",
+          "publisher": "江苏长电科技股份有限公司",
+          "date": "2026-04-10",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-10/600584_20260410_UBW0.pdf",
+          "quote": "公司2025年营业收入按市场应用领域划分情况：通讯电子占比36.4%、消费电子占比23.6%、运算电子占比21.3%、汽车电子占比9.6%、工业及医疗电子占比9.1%。"
+        },
+        {
+          "title": "江苏长电科技股份有限公司2026年半年度报告",
+          "publisher": "江苏长电科技股份有限公司",
+          "date": "2026-08-21",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-21/600584_20260821_UGPU.pdf",
+          "quote": "在高性能先进封装领域，公司自主研发的XDFOI®芯粒高密度多维异构集成平台已实现规模量产。基于XDFOI®平台开发的硅光引擎产品已完成客户样品交付并通过验证。"
+        }
+      ],
+      "unverified": "AI专项封测收入、客户和订单未披露；FCBGA规模量产能力对应的实际出货及硅光引擎量产时间未量化。"
+    },
+    {
+      "name": "通富微电",
+      "code": "002156.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-packaging",
+      "relatedSegments": [],
+      "productTags": [
+        "2D+",
+        "VISIONS",
+        "FCBGA",
+        "CPO",
+        "高性能计算封装"
+      ],
+      "subfield": "算力芯片先进封装",
+      "companyProfile": "通富微电提供集成电路封装测试服务，布局2D+、VISIONS、FCBGA和CPO等先进封装。公司服务高性能计算、通信、汽车电子和消费电子客户，处于芯片制造后道封测环节，具备境内外业务基础。",
+      "coreProducts": "提供2D+、VISIONS、FCBGA、CPO及SiP等封装测试方案，覆盖高性能计算、推理芯片和高速光互连需求，同时经营多类传统封装与测试产品。",
+      "ecosystemTags": [
+        "海外算力链",
+        "通用半导体上游"
+      ],
+      "customerRegion": "海外为主",
+      "customerRegionBasis": "2025年报披露境外收入185.94亿元、境内收入93.28亿元，境外为收入主要来源，故判海外为主；境外收入不等于海外AI封测收入。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为封装基板、键合材料、引线框架和封测设备供应商；直接下游为集成电路设计及制造厂商；终端为高性能计算、AI推理、通信和汽车电子。",
+      "customerTypes": "高性能计算、推理芯片、通信、汽车电子和消费电子领域芯片客户；具体AI客户及产品型号未披露。",
+      "competitors": {
+        "domestic": [
+          "长电科技",
+          "华天科技",
+          "甬矽电子"
+        ],
+        "overseas": [
+          "日月光投控",
+          "Amkor"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入279.21亿元，同比增长16.92%；集成电路封测主营收入272.48亿元，同比增长18.89%。先进封装营收占比提升，但AI专项金额及占比未披露。",
+      "upstreamDependencies": "直接上游为封装基板、键合材料、引线框架和封测设备供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "多款先进封装产品已批量导入高性能计算和推理芯片领域，表明相关封测服务进入量产阶段。2026年半年报仅披露先进封装业务营收占比稳步提升，未给出AI专项金额、客户或产品构成，不能将封测总收入或先进封装占比直接计为AI收入。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①高性能计算与推理芯片批量导入后的订单持续性及先进封装占比变化；②2D+、VISIONS、FCBGA和CPO等平台的客户扩展。",
+      "risks": "①先进封装占比提升未附AI专项金额，难以判断推理芯片业务实际贡献；②高性能计算封测需求与主要客户产品周期相关，订单波动可能影响产能利用。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "通富微电子股份有限公司2025年年度报告",
+          "publisher": "通富微电子股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225112762.PDF",
+          "quote": "2025年，公司实现营业收入279.21亿元，同比增长16.92%。"
+        },
+        {
+          "title": "通富微电子股份有限公司2026年半年度报告",
+          "publisher": "通富微电子股份有限公司",
+          "date": "2026-08-27",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527099.PDF",
+          "quote": "2026年上半年，先进封装业务营收占比稳步提升，多款产品已批量导入高性能计算、推理芯片等领域。"
+        }
+      ],
+      "unverified": "AI专项客户、订单、收入和先进封装中的AI占比未披露，无法量化推理芯片封测贡献。"
+    },
+    {
+      "name": "华天科技",
+      "code": "002185.SZ",
+      "layerId": "chips",
+      "segmentId": "chip-packaging",
+      "relatedSegments": [],
+      "productTags": [
+        "2.5D/3D",
+        "FCBGA",
+        "SiP",
+        "FOPLP",
+        "UHDFO"
+      ],
+      "subfield": "先进封装技术平台",
+      "companyProfile": "华天科技提供集成电路封装测试服务，持续布局2.5D/3D、FCBGA、SiP、FOPLP和UHDFO等技术。公司服务存储、汽车电子、通信及消费电子客户，处于芯片后道封装测试环节。",
+      "coreProducts": "产品与技术平台涵盖SiP、FC、TSV、FO、WLP、2.5D/3D、Chiplet和FOPLP，面向存储、高性能计算、汽车电子和多类集成电路封装测试需求。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露国内收入109.29亿元、国外收入62.85亿元，国内为收入主要来源，故判国内为主；区域数据未按AI或先进封装业务拆分。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为封装基板、键合材料、引线框架和封测设备供应商；直接下游为存储、逻辑及模拟芯片厂商；终端用于AI、高性能计算、汽车和消费电子。",
+      "customerTypes": "存储器、大尺寸FCBGA、SiP和汽车电子等领域客户；AI及2.5D具体客户名称、订单和平台未披露。",
+      "competitors": {
+        "domestic": [
+          "长电科技",
+          "通富微电",
+          "甬矽电子"
+        ],
+        "overseas": [
+          "日月光投控",
+          "Amkor"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入172.14亿元，同比增长19.03%；公司重点发展SiP、FC、TSV、FO、WLP及2.5D/3D等先进封装。AI相关封测收入未单独披露。",
+      "upstreamDependencies": "直接上游为封装基板、键合材料、引线框架和封测设备供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "2.5D/3D等封装可服务人工智能和高性能计算芯片。2026年半年报披露重点推进2.5D技术平台规模化量产，因此按先进封装平台量产进展列示；年报中UHDFO、FOPLP和Si Interposer 2.5D项目含研发内容，不与量产项目混写，AI专项收入未披露。",
+      "commercializationStage": "量产",
+      "evidenceLevel": "A",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①2.5D技术平台规模化量产的客户导入及实际收入转化；②Memory、大尺寸FCBGA、SiP和汽车电子领域客户开发进展。",
+      "risks": "①不同2.5D项目处于研发和量产推进的不同阶段，实际收入贡献难以拆分；②先进封装扩产和客户导入需要持续投入，量产爬坡节奏可能影响回报。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "天水华天科技股份有限公司2025年年度报告",
+          "publisher": "天水华天科技股份有限公司",
+          "date": "2026-03-31",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059982.PDF",
+          "quote": "重点加快2.5D技术平台产品量产进程，着力深化Memory、大尺寸FCBGA、SiP及汽车电子等重点领域的客户开发，持续扩大业务规模；同时加快推动CPO技术研发落地。"
+        },
+        {
+          "title": "天水华天科技股份有限公司2026年半年度报告",
+          "publisher": "天水华天科技股份有限公司",
+          "date": "2026-08-25",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488275.PDF",
+          "quote": "公司重点推进2.5D技术平台规模化量产，聚焦存储器、大尺寸FCBGA、SiP、汽车电子等领域客户开发，完成2.5D SiCS、Memory垂直打线、FCQFN汽车电子Wettable Flank等工艺技术的开发。"
+        }
+      ],
+      "unverified": "AI专项封测收入、客户和订单未披露；2.5D平台规模化量产的实际出货量及收入贡献未量化。"
+    },
+    {
+      "name": "甬矽电子",
+      "code": "688362.SH",
+      "layerId": "chips",
+      "segmentId": "chip-packaging",
+      "relatedSegments": [],
+      "productTags": [
+        "Fan-out",
+        "RWLP",
+        "2.5D/3D",
+        "FC-BGA",
+        "SiP"
+      ],
+      "subfield": "晶圆级与2.5D先进封装",
+      "companyProfile": "甬矽电子提供中高端集成电路封装测试服务，布局Fan-out、RWLP、2.5D/3D和FC-BGA等先进封装。公司服务通信、汽车电子、消费电子及高性能计算客户，处于芯片后道封装测试环节。",
+      "coreProducts": "形成Bumping、CP、FC、FT一站式交付能力，并布局Fan-out、RWLP、2.5D/3D、FC-BGA和高密度SiP；相关平台用于晶圆级封装和异构集成。",
+      "ecosystemTags": [
+        "通用半导体上游"
+      ],
+      "customerRegion": "国内为主",
+      "customerRegionBasis": "2025年报披露境内收入33.20亿元、境外收入10.08亿元，境内为收入主要来源，故判国内为主；区域收入未按AI或2.5D产品拆分。来源：公司2025年年度报告。",
+      "chainPosition": "直接上游为封装基板、键合材料、引线框架和封测设备供应商；直接下游为集成电路设计、制造及系统厂商；终端包括高性能计算、AI和汽车电子。",
+      "customerTypes": "中高端芯片设计及系统客户，覆盖通信、汽车电子和消费电子等领域；2.5D验证客户及AI终端客户名称未披露。",
+      "competitors": {
+        "domestic": [
+          "长电科技",
+          "通富微电",
+          "华天科技"
+        ],
+        "overseas": [
+          "日月光投控",
+          "Amkor"
+        ]
+      },
+      "businessSnapshot": "2025年营业收入43.98亿元，同比增长21.87%；集成电路封测主营收入43.27亿元，同比增长22.39%。2.5D产品及AI专项封测收入未单独披露。",
+      "upstreamDependencies": "直接上游为封装基板、键合材料、引线框架和封测设备供应商。",
+      "aiRelationType": "供应",
+      "relationDescription": "Fan-out、RWLP和2.5D/3D可用于高算力芯片封装。2026年半年报披露RWLP已量产，基于硅转接板和硅桥方案的两种2.5D产品已送样并正与多家客户验证，因此按2.5D客户验证列示，不写成2.5D量产；AI专项收入和客户未披露。",
+      "commercializationStage": "客户验证",
+      "evidenceLevel": "B",
+      "aiRevenueOrOrders": "未披露",
+      "customers": "未披露",
+      "focus": "①硅转接板与硅桥两类2.5D产品的客户验证、订单转化及后续量产进度；②RWLP量产后规模爬坡和一站式交付能力的客户扩展。",
+      "risks": "①两种2.5D产品仍处客户验证，后续订单、良率和量产时间存在不确定性；②二期项目建设扩大产能，验证及爬坡不及预期可能增加成本压力。",
+      "dataAsOf": "2026-06-30",
+      "sources": [
+        {
+          "title": "甬矽电子（宁波）股份有限公司2025年年度报告",
+          "publisher": "甬矽电子（宁波）股份有限公司",
+          "date": "2026-04-21",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-21/688362_20260421_FZER.pdf",
+          "quote": "公司已经掌握了系统级封装电磁屏蔽（EMI Shielding）技术、芯片表面金属凸点（Bumping）技术、Fan-in技术，并已完成Fan-out、2.5D封装、高密度系统级封装技术、大尺寸FC-BGA等封装技术的通线。"
+        },
+        {
+          "title": "甬矽电子（宁波）股份有限公司2026年半年度报告",
+          "publisher": "甬矽电子（宁波）股份有限公司",
+          "date": "2026-08-26",
+          "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-26/688362_20260826_9OWE.pdf",
+          "quote": "基于硅转接板和硅桥方案的2.5D产品均实现客户送样，目前正在与多家客户进行产品验证。"
+        }
+      ],
+      "unverified": "2.5D验证客户、订单、量产时间及AI专项收入未披露；RWLP量产不能外推为2.5D已量产。"
+    }
+  ],
+  "industryReferences": [],
+  "excluded": []
+}
