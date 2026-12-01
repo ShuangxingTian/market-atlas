@@ -2655,6 +2655,9 @@ a:focus-visible {
 
 /* Three-level industry explorer: stage → sector → niche */
 .chain-explorer {
+  /* Reserve the same space for each stage, with room for the path summary and company browser. */
+  --chain-list-height: clamp(344px, calc(100dvh - var(--atlas-map-content-offset, 0px) - 128px), 448px);
+  min-height: var(--chain-list-height);
   display: grid;
   grid-template-columns: minmax(190px, 0.72fr) minmax(270px, 1fr) minmax(330px, 1.25fr);
 }
@@ -2693,8 +2696,7 @@ a:focus-visible {
 }
 
 .chain-option-list {
-  /* Leave space for the path summary and the company browser below the map. */
-  max-height: clamp(344px, calc(100dvh - var(--atlas-map-content-offset, 0px) - 128px), 448px);
+  max-height: var(--chain-list-height);
   padding: 8px;
   display: grid;
   align-content: start;
@@ -3047,6 +3049,7 @@ a:focus-visible {
 
 @media (max-width: 900px) {
   .chain-explorer {
+    min-height: 0;
     grid-template-columns: 1fr;
   }
 
