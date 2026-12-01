@@ -27,7 +27,7 @@ import semiconductorResearch from '../../data/semiconductor.research.json'
 import '../App.css'
 import SiteHeader from '../components/SiteHeader'
 import SiteFooter from '../components/SiteFooter'
-import ChainExplorer from '../components/ChainExplorer'
+import ChainExplorer, { ChainExplorerHeader } from '../components/ChainExplorer'
 import PrototypeCompanyDetail from '../components/PrototypeCompanyDetail'
 
 type LayerId = 'chips' | 'computing' | 'infrastructure' | 'models' | 'applications' | 'physical'
@@ -322,21 +322,11 @@ export default function Home({ variant = 'ai' }: { variant?: DirectionVariant })
   const [market, setMarket] = useState<MarketFilter>('全部')
   const [query, setQuery] = useState('')
   const [selectedId, setSelectedId] = useState(initialCompany.id)
-  const [mapOpen, setMapOpen] = useState(true)
-  const mapOpenRef = useRef(true)
-  const suppressAutoOpenRef = useRef(0)
-  const mapMotionLockRef = useRef(0)
-  const mapSectionRef = useRef<HTMLElement>(null)
+  const atlasHeaderRef = useRef<HTMLDivElement>(null)
+  const introRef = useRef<HTMLElement>(null)
+  const mapRef = useRef<HTMLDivElement>(null)
+  const mapHeadingRef = useRef<HTMLElement>(null)
   const detailPanelRef = useRef<HTMLDivElement>(null)
-
-  const updateMapOpen = (open: boolean) => {
-    const now = performance.now()
-    suppressAutoOpenRef.current = now + 450
-    mapMotionLockRef.current = now + 320
-    window.scrollTo({ top: window.scrollY, behavior: 'instant' })
-    mapOpenRef.current = open
-    setMapOpen(open)
-  }
 
   const filteredCompanies = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase()
@@ -408,67 +398,28 @@ export default function Home({ variant = 'ai' }: { variant?: DirectionVariant })
   }, [visibleSelectedId])
 
   useEffect(() => {
-    let lastScrollY = window.scrollY
-    let frame = 0
-    let suppressionTimer = 0
+    const header = atlasHeaderRef.current
+    const intro = introRef.current
+    const map = mapRef.current
+    const mapHeading = mapHeadingRef.current
+    if (!header || !intro || !map || !mapHeading) return
 
-    const lockMapMotion = () => {
-      mapMotionLockRef.current = performance.now() + 320
-      window.clearTimeout(suppressionTimer)
-      suppressionTimer = window.setTimeout(() => {
-        lastScrollY = window.scrollY
-      }, 320)
+    const viewportStyle = document.documentElement.style
+    const updateLayoutMeasurements = () => {
+      const headingHeight = mapHeading.getBoundingClientRect().height
+      const mapContentOffset = map.getBoundingClientRect().top + window.scrollY + headingHeight
+      viewportStyle.setProperty('--atlas-header-height', `${header.getBoundingClientRect().height}px`)
+      map.style.setProperty('--atlas-map-heading-height', `${headingHeight}px`)
+      map.style.setProperty('--atlas-map-content-offset', `${mapContentOffset}px`)
     }
-
-    const openMap = () => {
-      if (mapOpenRef.current) return
-      mapOpenRef.current = true
-      setMapOpen(true)
-      lockMapMotion()
-    }
-
-    const collapseMapForReading = () => {
-      if (!mapOpenRef.current) return
-      mapOpenRef.current = false
-      setMapOpen(false)
-      lockMapMotion()
-    }
-
-    const checkScrollPosition = () => {
-      frame = 0
-      const currentScrollY = window.scrollY
-      const delta = currentScrollY - lastScrollY
-      lastScrollY = currentScrollY
-      if (performance.now() < mapMotionLockRef.current || Math.abs(delta) < 3) return
-
-      const mapTop = mapSectionRef.current?.getBoundingClientRect().top ?? Number.NEGATIVE_INFINITY
-      if (delta > 0) {
-        collapseMapForReading()
-      } else if (
-        performance.now() >= suppressAutoOpenRef.current
-        && (mapTop >= -120 || currentScrollY <= 80)
-      ) {
-        openMap()
-      }
-    }
-
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(checkScrollPosition)
-    }
-
-    const onWheel = (event: WheelEvent) => {
-      if (event.deltaY >= 0 || window.scrollY > 0 || performance.now() < mapMotionLockRef.current) return
-      if (event.target instanceof Element && event.target.closest('.workspace')) return
-      openMap()
-    }
-
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('wheel', onWheel, { passive: true })
+    const observer = new ResizeObserver(updateLayoutMeasurements)
+    updateLayoutMeasurements()
+    observer.observe(header)
+    observer.observe(intro)
+    observer.observe(mapHeading)
     return () => {
-      if (frame) cancelAnimationFrame(frame)
-      window.clearTimeout(suppressionTimer)
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('wheel', onWheel)
+      observer.disconnect()
+      viewportStyle.removeProperty('--atlas-header-height')
     }
   }, [])
 
@@ -522,21 +473,18 @@ export default function Home({ variant = 'ai' }: { variant?: DirectionVariant })
 
   const locateSelectedLayer = () => {
     if (!selectedCompany) return
-    updateMapOpen(true)
     applyCompanyPath(selectedCompany)
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        document.getElementById('chain-map')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-      })
-    })
+    mapRef.current?.scrollIntoView({ block: 'start' })
   }
 
   return (
-    <div className="app-shell">
-      <SiteHeader />
+    <div className="app-shell atlas-page" data-active-group={activeGroup}>
+      <div className="atlas-header" ref={atlasHeaderRef}>
+        <SiteHeader />
+      </div>
 
-      <main className="main-container">
-        <section className="intro" aria-labelledby="page-title">
+      <main className="main-container atlas-content">
+        <section className="intro" aria-labelledby="page-title" ref={introRef}>
           <div>
             <h1 id="page-title">{isSemiconductor ? '从核心软硬件到制造封测，看懂半导体自主可控' : '从算力到场景，看懂 AI 产业链与公司关联'}</h1>
           </div>
@@ -547,7 +495,8 @@ export default function Home({ variant = 'ai' }: { variant?: DirectionVariant })
           </div>
         </section>
 
-        <section className="map-section" id="chain-map" aria-labelledby="map-title" ref={mapSectionRef}>
+        <div className="atlas-map" ref={mapRef}>
+          <ChainExplorerHeader mapLabel={isSemiconductor ? 'SEMICONDUCTOR CHAIN' : 'AI CHAIN'} ref={mapHeadingRef} />
           <ChainExplorer
             layers={layers}
             segments={segments}
@@ -557,15 +506,12 @@ export default function Home({ variant = 'ai' }: { variant?: DirectionVariant })
             activeLayer={activeLayer}
             activeSegment={activeSegment}
             showAllCompanies={showAllCompanies}
-            open={mapOpen}
-            mapLabel={isSemiconductor ? 'SEMICONDUCTOR CHAIN' : 'AI CHAIN'}
-            onOpenChange={updateMapOpen}
             onSelectGroup={selectGroup}
             onSelectLayer={selectLayer}
             onSelectSegment={selectSegment}
             onShowAllCompanies={showEveryCompany}
           />
-        </section>
+        </div>
 
         <section className="workspace" aria-label="公司浏览器">
           <div className="panel company-panel">

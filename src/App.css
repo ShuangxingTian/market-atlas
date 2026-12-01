@@ -164,10 +164,6 @@
   white-space: nowrap;
 }
 
-.map-section {
-  scroll-margin-top: 88px;
-}
-
 .section-heading {
   margin-bottom: 16px;
   display: flex;
@@ -1581,7 +1577,7 @@ input:focus-visible {
     position: sticky;
     z-index: 5;
     top: -25px;
-    margin: -25px -26px 0;
+    margin: -25px -26px 16px;
     padding: 25px 26px 21px;
     border-bottom: 1px solid var(--line);
     background: var(--surface);
@@ -2658,36 +2654,6 @@ a:focus-visible {
 
 
 /* Three-level industry explorer: stage → sector → niche */
-.chain-explorer-shell {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: var(--shadow-soft);
-}
-
-.chain-explorer-rule {
-  min-height: 45px;
-  padding: 10px 16px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  border-bottom: 1px solid var(--line);
-  background: var(--canvas);
-  color: var(--ink-secondary);
-  font-size: 12px;
-}
-
-.chain-explorer-rule > svg {
-  color: var(--brand);
-}
-
-.chain-explorer-rule small {
-  margin-left: auto;
-  color: var(--ink-muted);
-  font-size: 11px;
-}
-
 .chain-explorer {
   display: grid;
   grid-template-columns: minmax(190px, 0.72fr) minmax(270px, 1fr) minmax(330px, 1.25fr);
@@ -2727,11 +2693,13 @@ a:focus-visible {
 }
 
 .chain-option-list {
-  max-height: 344px;
+  /* Leave space for the path summary and the company browser below the map. */
+  max-height: clamp(344px, calc(100dvh - var(--atlas-map-content-offset, 0px) - 128px), 448px);
   padding: 8px;
   display: grid;
   align-content: start;
   gap: 6px;
+  overflow-x: hidden;
   overflow-y: auto;
   scrollbar-width: thin;
 }
@@ -2840,7 +2808,7 @@ a:focus-visible {
 }
 
 .chain-layer-option {
-  min-height: 91px;
+  min-height: 96px;
   padding: 13px 11px;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto auto;
@@ -2894,7 +2862,7 @@ a:focus-visible {
 }
 
 .chain-segment-option {
-  min-height: 60px;
+  min-height: 64px;
   padding: 10px 12px;
   display: flex;
   align-items: center;
@@ -3114,18 +3082,6 @@ a:focus-visible {
 }
 
 @media (max-width: 640px) {
-  .chain-explorer-rule {
-    align-items: flex-start;
-    flex-wrap: wrap;
-    padding: 11px 13px;
-  }
-
-  .chain-explorer-rule small {
-    width: 100%;
-    margin-left: 24px;
-    line-height: 1.5;
-  }
-
   .chain-column-heading {
     min-height: 44px;
     padding: 9px 12px;
@@ -3199,39 +3155,75 @@ a:focus-visible {
 
 
 /* Atlas visual pass: transit-map language and restrained motion */
-.chain-explorer-shell {
-  --active-stage: var(--brand);
-  --active-soft: var(--brand-soft);
-  position: relative;
-  border-color: var(--line-strong);
-  border-radius: 16px;
-  box-shadow: 0 20px 48px -36px var(--shadow-color), var(--shadow-soft);
+:root {
+  scroll-padding-top: var(--atlas-header-height, 0px);
 }
 
-.chain-explorer-shell[data-active-group="上游"] {
+.atlas-page {
+  --active-stage: var(--brand);
+  --active-soft: var(--brand-soft);
+}
+
+.atlas-page[data-active-group="上游"] {
   --active-stage: var(--upstream);
   --active-soft: var(--upstream-soft);
 }
 
-.chain-explorer-shell[data-active-group="中游"] {
+.atlas-page[data-active-group="中游"] {
   --active-stage: var(--midstream);
   --active-soft: var(--midstream-soft);
 }
 
-.chain-explorer-shell[data-active-group="下游"] {
+.atlas-page[data-active-group="下游"] {
   --active-stage: var(--downstream);
   --active-soft: var(--downstream-soft);
 }
 
+.atlas-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--canvas);
+}
+
 .chain-explorer-rule {
+  --rule-tint: color-mix(in oklab, var(--active-soft) 68%, var(--surface));
+  position: sticky;
+  top: var(--atlas-header-height, 0px);
+  z-index: 6;
   min-height: 64px;
-  padding: 13px 18px;
+  padding: 14px 19px;
   display: grid;
-  grid-template-columns: auto minmax(280px, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
   gap: 24px;
-  border-bottom: 1px solid var(--line);
-  background: color-mix(in oklab, var(--active-soft) 68%, var(--surface));
+  background: var(--canvas);
   color: var(--ink);
+}
+
+.chain-explorer-rule::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid var(--line-strong);
+  border-bottom-color: var(--line);
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(var(--rule-tint), var(--rule-tint)), var(--surface);
+  content: "";
+}
+
+.chain-explorer-shell {
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+  background: var(--surface);
+  box-shadow: 0 20px 48px -36px var(--shadow-color), var(--shadow-soft);
+}
+
+.chain-explorer-shell,
+.chain-explorer-shell button {
+  scroll-margin-top: calc(var(--atlas-map-heading-height, 0px) + 8px);
 }
 
 .chain-map-signature {
@@ -3452,7 +3444,7 @@ a:focus-visible {
 .chain-layer-option.active::after {
   position: absolute;
   top: 50%;
-  right: -13px;
+  right: -12px;
   width: 12px;
   height: 1px;
   background: var(--active-stage);
@@ -3573,7 +3565,7 @@ a:focus-visible {
 
 @media (max-width: 1180px) {
   .chain-explorer-rule {
-    grid-template-columns: auto minmax(250px, 1fr);
+    grid-template-columns: auto minmax(0, 1fr);
   }
 
   .chain-rule-note {
@@ -3597,9 +3589,22 @@ a:focus-visible {
 }
 
 @media (max-width: 640px) {
+  .atlas-content {
+    padding-top: 14px;
+  }
+
+  .atlas-content .intro {
+    margin-bottom: 14px;
+    gap: 10px;
+  }
+
+  .atlas-content .intro h1 {
+    font-size: clamp(21px, 5.8vw, 27px);
+  }
+
   .chain-explorer-rule {
     min-height: 0;
-    padding: 13px;
+    padding: 14px;
     grid-template-columns: 1fr;
     gap: 12px;
   }
@@ -3644,6 +3649,21 @@ a:focus-visible {
 
   .ai-relation-route:hover > svg {
     transform: rotate(90deg);
+  }
+}
+
+@media (max-height: 560px) {
+  .atlas-content {
+    padding-top: 10px;
+  }
+
+  .atlas-content .intro {
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+
+  .atlas-content .intro h1 {
+    font-size: clamp(18px, 3.6vw, 26px);
   }
 }
 
@@ -3787,109 +3807,6 @@ a:focus-visible {
 }
 
 
-/* Collapsible atlas header and asymmetric research workspace */
-.chain-explorer-rule {
-  grid-template-columns: auto minmax(0, 1fr) auto;
-}
-
-.chain-rule-actions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 16px;
-}
-
-.chain-map-toggle {
-  min-height: 36px;
-  padding: 6px 10px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  flex: 0 0 auto;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--surface);
-  color: var(--ink-secondary);
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: border-color 160ms ease-out, color 160ms ease-out, background-color 160ms ease-out;
-}
-
-.chain-map-toggle:hover {
-  border-color: var(--active-stage);
-  background: var(--active-soft);
-  color: var(--active-stage);
-}
-
-.chain-map-toggle:focus-visible {
-  outline: 2px solid var(--active-stage);
-  outline-offset: 2px;
-}
-
-.chain-collapsed-path {
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  color: var(--ink-secondary);
-  font-size: 11px;
-  line-height: 1.5;
-}
-
-.chain-collapsed-path > svg {
-  flex: 0 0 auto;
-  color: var(--line-strong);
-}
-
-.chain-collapsed-path > strong {
-  padding: 3px 7px;
-  border-radius: 5px;
-  background: var(--active-soft);
-  color: var(--active-stage);
-  font-weight: 700;
-}
-
-.chain-explorer-shell[data-map-open="false"] .chain-explorer-rule {
-  border-bottom-color: transparent;
-}
-
-.chain-collapsible-content {
-  height: 0;
-  overflow: hidden;
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(-4px);
-  transform-origin: top center;
-}
-
-.chain-collapsible-content[data-state="open"] {
-  height: var(--radix-collapsible-content-height);
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateY(0);
-  animation: chain-content-enter 260ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.chain-collapsible-content[data-state="closed"] {
-  visibility: visible;
-  animation: chain-content-exit 200ms cubic-bezier(0.4, 0, 1, 1) forwards;
-}
-
-@keyframes chain-content-enter {
-  from { height: 0; opacity: 0.45; transform: translateY(-6px); }
-  to { height: var(--radix-collapsible-content-height); opacity: 1; transform: translateY(0); }
-}
-
-@keyframes chain-content-exit {
-  from { height: var(--radix-collapsible-content-height); opacity: 1; visibility: visible; transform: translateY(0); }
-  to { height: 0; opacity: 0; visibility: hidden; transform: translateY(-4px); }
-}
-
 .chain-option-list > button {
   animation: chain-option-enter 200ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
@@ -3924,63 +3841,9 @@ a:focus-visible {
 }
 
 @media (min-width: 901px) {
-  .workspace {
+  .atlas-content .workspace {
+    height: max(340px, calc(100dvh - var(--atlas-header-height, 0px) - 28px));
     grid-template-columns: minmax(300px, 1fr) minmax(0, 2fr);
     gap: 24px;
-  }
-}
-
-@media (max-width: 1180px) {
-  .chain-explorer-rule {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-  }
-
-  .chain-rule-actions {
-    gap: 8px;
-  }
-}
-
-@media (max-width: 760px) {
-  .chain-collapsed-path {
-    justify-content: flex-start;
-  }
-}
-
-@media (max-width: 640px) {
-  .chain-explorer-rule {
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 12px;
-  }
-
-  .chain-rule-track,
-  .chain-collapsed-path {
-    grid-column: 1 / -1;
-    grid-row: 2;
-  }
-
-  .chain-rule-actions {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .chain-map-toggle {
-    min-width: 44px;
-    min-height: 44px;
-    padding: 8px 10px;
-  }
-
-  .chain-collapsed-path {
-    gap: 4px;
-    font-size: 10px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .chain-collapsible-content {
-    animation: none;
-  }
-
-  .chain-map-toggle {
-    transition: none;
   }
 }
